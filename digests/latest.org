@@ -1,16 +1,17 @@
-* AI Digest — 2026-11-29
-
-** Signal (LLM-filtered)
-- Fleetlayer is a framework for running many AI agents on multiple machines.
-- WebBrain is an open-source browser agent for local LLMs.
-- Code-driven AI illustrations offer greater utility than those from dedicated image models.
+* AI Digest — 2026-11-30
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://tinysfo.com/][Show HN: I made a tiny live replica of SFO]] (395pts, 120 comments)
-- [[https://trost.co/venndetta/][Show HN: Venndetta, daily Venn diagram puzzles about real-world data]] (44pts, 20 comments)
-- [[https://fleetlayer.ai/][Show HN: Fleetlayer – Framework for running many AI agents on multiple machines]] (32pts, 21 comments)
-- [[https://github.com/webbrain-one/webbrain][Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)]] (22pts, 13 comments)
+- [[https://twitter.com/complex_maths/status/2126864616538165581][Google account banned due to Gemini usage?]] (568pts, 365 comments)
+- [[https://twitter.com/AndrewCurran_/status/2127127873802911864][Anthropic has made a major breakthrough in theoretical cryptanalysis]] (363pts, 312 comments)
+- [[https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3][MIT cryptography workshop had a panel on "Understanding the Anthropic results"]] (287pts, 185 comments)
+- [[https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate][Claude and I found a dwarf planet candidate]] (253pts, 110 comments)
+- [[https://twitter.com/nixonist/status/2126542374914650114][Evidence Claude silently degrades output, instructed to hide it from the user]] (74pts, 23 comments)
+- [[https://vedder.io/misc/end_of_robot_learning.html][The End of Robot Learning and the Last Research Agenda]] (62pts, 31 comments)
+- [[https://twitter.com/edandersen/status/2127012038471987306][Leaked Gemini API Key Could Lead to Entire Google Account Suspension]] (43pts, 4 comments)
+- [[https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/][Porting Old Llamasoft Games to iOS]] (27pts, 7 comments)
+- [[https://wideband.dev/app?promo=HACKERNEWS][Show HN: Flat fee inference limited by speed, not tokens]] (27pts, 34 comments)
+- [[https://twitter.com/PatrickToulme/status/2126897383137071544][Claude may be putting a negative weight on solutions that are too correct]] (23pts, 7 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/][Code-driven AI illustrations are more useful than images from dedicated image models]] — Simon Willison
-- [[https://simonwillison.net/2026/Nov/28/datasette-charts-pie/][datasette-charts-pie 0.1a0]] — Simon Willison
+- [[https://simonwillison.net/2026/Nov/29/lennys-podcast/][Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison]] — Simon Willison
+- [[https://simonwillison.net/2026/Nov/29/sqlite-utils/][sqlite-utils 4.2.2]] — Simon Willison
