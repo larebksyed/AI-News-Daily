@@ -1,17 +1,30 @@
-* AI Digest — 2026-11-30
+* AI Digest — 2026-12-01
+
+** Signal (LLM-filtered)
+- LLM weights were generated as code using another LLM.
+- An assessment of Anthropic's findings on lattice cryptography was published.
+- Homomorphic encrypted Llama 3.1 8B achieved a speed of 1.7 tokens per second.
+- Anthropic is reportedly announcing a breakthrough in quantum-resistant ML-KEM encryption.
+- OpenRouter users spent more on Google models than Anthropic models.
+- Claude Code facilitated the creation of agents from a single session.
+- Netomi introduced agentic web capabilities for enterprise use.
+- Google's AI blog discussed the impact of agents on software engineering.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://twitter.com/complex_maths/status/2126864616538165581][Google account banned due to Gemini usage?]] (568pts, 365 comments)
-- [[https://twitter.com/AndrewCurran_/status/2127127873802911864][Anthropic has made a major breakthrough in theoretical cryptanalysis]] (363pts, 312 comments)
-- [[https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3][MIT cryptography workshop had a panel on "Understanding the Anthropic results"]] (287pts, 185 comments)
-- [[https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate][Claude and I found a dwarf planet candidate]] (253pts, 110 comments)
-- [[https://twitter.com/nixonist/status/2126542374914650114][Evidence Claude silently degrades output, instructed to hide it from the user]] (74pts, 23 comments)
-- [[https://vedder.io/misc/end_of_robot_learning.html][The End of Robot Learning and the Last Research Agenda]] (62pts, 31 comments)
-- [[https://twitter.com/edandersen/status/2127012038471987306][Leaked Gemini API Key Could Lead to Entire Google Account Suspension]] (43pts, 4 comments)
-- [[https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/][Porting Old Llamasoft Games to iOS]] (27pts, 7 comments)
-- [[https://wideband.dev/app?promo=HACKERNEWS][Show HN: Flat fee inference limited by speed, not tokens]] (27pts, 34 comments)
-- [[https://twitter.com/PatrickToulme/status/2126897383137071544][Claude may be putting a negative weight on solutions that are too correct]] (23pts, 7 comments)
+- [[https://weights-as-code.pages.dev/][I built an LLM where Gemini 4 wrote the initial weights as code]] (501pts, 167 comments)
+- [[https://cirg.org/statements/1/][Initial Assessment of Anthropic's Findings on Lattice Cryptography]] (473pts, 273 comments)
+- [[https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf][Galactic quasi-polynomial quantum algorithms for integral and module lattices (pdf)]] (219pts, 113 comments)
+- [[https://openai.com/index/people-must-remain-in-control-of-the-future/][People must remain in control of the future]] (194pts, 312 comments)
+- [[https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/][Writing a paper is no longer a signal]] (167pts, 168 comments)
+- [[https://bel.belfortlabs.com/][Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second]] (110pts, 42 comments)
+- [[https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/][GPT-6 Astra sabotages AI safety efforts]] (88pts, 34 comments)
+- [[https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers][Anthropic to announce it cracked quantum-resistant ML-KEM encryption]] (55pts, 1 comments)
+- [[https://twitter.com/OpenRouter/status/2127441848339988867]["Yesterday, OpenRouter users spent more on models from Google than Anthropic"]] (39pts, 16 comments)
+- [[https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html][From one Claude Code session to a team of agents]] (28pts, 9 comments)
+- [[https://twitter.com/anorthwall/status/2127113022972088758][Claude silently prevents security camera code from describing ethnicity, age]] (20pts, 5 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://simonwillison.net/2026/Nov/29/lennys-podcast/][Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison]] — Simon Willison
-- [[https://simonwillison.net/2026/Nov/29/sqlite-utils/][sqlite-utils 4.2.2]] — Simon Willison
+- [[https://openai.com/business/customer-stories/netomi-2026][Netomi unlocks the agentic web for the enterprise]] — OpenAI Blog
+- [[https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/][How agents are reshaping software engineering]] — Google AI Blog
+- [[https://blog.google/products-and-platforms/products/search/search-services-history-controls/][We're rolling out a new model training control for Search Services History.]] — Google AI Blog
+- [[https://simonwillison.net/2026/Nov/30/week-progress/][Week Progress]] — Simon Willison
