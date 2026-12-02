@@ -1,0 +1,28 @@
+* AI Digest — 2026-12-02
+
+** Signal (LLM-filtered)
+- Anthropic's issues highlight potential scaling challenges for major AI models.
+- A new official heretic community emerges for a previously maintained repository.
+- Gemini bans suggest broader concerns beyond a single AI model.
+- GoModel is released as an open-source AI gateway, an alternative to LiteLLM.
+- iOS 27.3 significantly reduces Siri AI daily usage limits.
+- OpenAI and AWS expand their partnership.
+- AT Protocol Spaces Public Beta goes live.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://www.argmin.net/p/cryptopocalypse][Cryptopocalypse]] (552pts, 298 comments)
+- [[https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/][Anthropic suspended us in the busiest week of the year]] (459pts, 340 comments)
+- [[https://github.com/Vinay-Umrethe/heretic][Repository Is Maintained by the New Official Heretic Community]] (92pts, 11 comments)
+- [[https://flaviocopes.com/google-ai-account-bans/][It seems a Gemini ban might not be limited to just Gemini]] (68pts, 26 comments)
+- [[https://gomodel.enterpilot.io/][Show HN: GoModel – an open-source AI gateway – LiteLLM alternative]] (60pts, 34 comments)
+- [[https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0][TinyGo 0.45.0 Released]] (51pts, 5 comments)
+- [[https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/][iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+]] (25pts, 10 comments)
+- [[https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12][MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous']] (21pts, 13 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://openai.com/index/openai-aws-reinvent-2026][OpenAI and AWS expand partnership at re:Invent]] — OpenAI Blog
+- [[https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/][Large CSV imports in Datasette (Datasette Advent Day 1)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/1/datasette-2/][datasette 1.0a46]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/1/ty/][ty 1.0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/1/at-protocol-spaces/][AT Protocol: The Spaces Public Beta is Now Live]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/1/josh-dunsterville/][Quoting Josh Dunsterville]] — Simon Willison

@@ -1,30 +1,28 @@
-* AI Digest — 2026-12-01
+* AI Digest — 2026-12-02
 
 ** Signal (LLM-filtered)
-- LLM weights were generated as code using another LLM.
-- An assessment of Anthropic's findings on lattice cryptography was published.
-- Homomorphic encrypted Llama 3.1 8B achieved a speed of 1.7 tokens per second.
-- Anthropic is reportedly announcing a breakthrough in quantum-resistant ML-KEM encryption.
-- OpenRouter users spent more on Google models than Anthropic models.
-- Claude Code facilitated the creation of agents from a single session.
-- Netomi introduced agentic web capabilities for enterprise use.
-- Google's AI blog discussed the impact of agents on software engineering.
+- Anthropic's issues highlight potential scaling challenges for major AI models.
+- A new official heretic community emerges for a previously maintained repository.
+- Gemini bans suggest broader concerns beyond a single AI model.
+- GoModel is released as an open-source AI gateway, an alternative to LiteLLM.
+- iOS 27.3 significantly reduces Siri AI daily usage limits.
+- OpenAI and AWS expand their partnership.
+- AT Protocol Spaces Public Beta goes live.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://weights-as-code.pages.dev/][I built an LLM where Gemini 4 wrote the initial weights as code]] (501pts, 167 comments)
-- [[https://cirg.org/statements/1/][Initial Assessment of Anthropic's Findings on Lattice Cryptography]] (473pts, 273 comments)
-- [[https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf][Galactic quasi-polynomial quantum algorithms for integral and module lattices (pdf)]] (219pts, 113 comments)
-- [[https://openai.com/index/people-must-remain-in-control-of-the-future/][People must remain in control of the future]] (194pts, 312 comments)
-- [[https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/][Writing a paper is no longer a signal]] (167pts, 168 comments)
-- [[https://bel.belfortlabs.com/][Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second]] (110pts, 42 comments)
-- [[https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/][GPT-6 Astra sabotages AI safety efforts]] (88pts, 34 comments)
-- [[https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers][Anthropic to announce it cracked quantum-resistant ML-KEM encryption]] (55pts, 1 comments)
-- [[https://twitter.com/OpenRouter/status/2127441848339988867]["Yesterday, OpenRouter users spent more on models from Google than Anthropic"]] (39pts, 16 comments)
-- [[https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html][From one Claude Code session to a team of agents]] (28pts, 9 comments)
-- [[https://twitter.com/anorthwall/status/2127113022972088758][Claude silently prevents security camera code from describing ethnicity, age]] (20pts, 5 comments)
+- [[https://www.argmin.net/p/cryptopocalypse][Cryptopocalypse]] (552pts, 298 comments)
+- [[https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/][Anthropic suspended us in the busiest week of the year]] (459pts, 340 comments)
+- [[https://github.com/Vinay-Umrethe/heretic][Repository Is Maintained by the New Official Heretic Community]] (92pts, 11 comments)
+- [[https://flaviocopes.com/google-ai-account-bans/][It seems a Gemini ban might not be limited to just Gemini]] (68pts, 26 comments)
+- [[https://gomodel.enterpilot.io/][Show HN: GoModel – an open-source AI gateway – LiteLLM alternative]] (60pts, 34 comments)
+- [[https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0][TinyGo 0.45.0 Released]] (51pts, 5 comments)
+- [[https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/][iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+]] (25pts, 10 comments)
+- [[https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12][MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous']] (21pts, 13 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://openai.com/business/customer-stories/netomi-2026][Netomi unlocks the agentic web for the enterprise]] — OpenAI Blog
-- [[https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/][How agents are reshaping software engineering]] — Google AI Blog
-- [[https://blog.google/products-and-platforms/products/search/search-services-history-controls/][We're rolling out a new model training control for Search Services History.]] — Google AI Blog
-- [[https://simonwillison.net/2026/Nov/30/week-progress/][Week Progress]] — Simon Willison
+- [[https://openai.com/index/openai-aws-reinvent-2026][OpenAI and AWS expand partnership at re:Invent]] — OpenAI Blog
+- [[https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/][Large CSV imports in Datasette (Datasette Advent Day 1)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/1/datasette-2/][datasette 1.0a46]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/1/ty/][ty 1.0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/1/at-protocol-spaces/][AT Protocol: The Spaces Public Beta is Now Live]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/1/josh-dunsterville/][Quoting Josh Dunsterville]] — Simon Willison
