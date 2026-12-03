@@ -1,0 +1,25 @@
+* AI Digest — 2026-12-03
+
+** Signal (LLM-filtered)
+- Gemini 4 Live and Gemini 4 Live Translate represent a notable release with new capabilities.
+- Joint statement on transition to post-quantum cryptography indicates a significant industry move.
+- Sanders Declares a National Emergency on AI signals a high-level policy response to AI's impact.
+- The demand for frontier intelligence suggests a growing industry focus on advanced AI capabilities.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://www.dwarkesh.com/p/no-internal-external-gap][Anthropic and OpenAI should release their secret internal models]] (655pts, 417 comments)
+- [[https://openai.com/index/joint-statement-post-quantum-cryptography/][Joint statement on transition to post-quantum cryptography]] (156pts, 91 comments)
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/][Gemini 4 Live and Gemini 4 Live Translate]] (125pts, 23 comments)
+- [[https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/][Agent harnesses need their eBPF]] (55pts, 10 comments)
+- [[https://www.anthropic.com/news/joint-statement-post-quantum-cryptography][Joint statement on transition to post-quantum cryptography]] (46pts, 5 comments)
+- [[https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/][Sanders Declares a National Emergency on AI]] (42pts, 30 comments)
+- [[https://news.ycombinator.com/item?id=50734479][Ask HN: Should kids today learn programming or jump to directing agents]] (29pts, 36 comments)
+- [[https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf][A counterexample to the invariant subspace problem (pdf)]] (29pts, 6 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://openai.com/index/the-demand-for-frontier-intelligence][The demand for frontier intelligence]] — OpenAI Blog
+- [[https://openai.com/business/customer-stories/leave-a-nest][How Leave a Nest’s CIO caught an outdated slide with his dot]] — OpenAI Blog
+- [[https://openai.com/index/joint-statement-post-quantum-cryptography][Joint statement on transition to post-quantum cryptography]] — OpenAI Blog
+- [[https://simonwillison.net/2026/Dec/3/matthew-prince/][Quoting Matthew Prince]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/2/datasette-charts/][Datasette Charts: Datasette Advent Day 2]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/2/datasette/][datasette 1.0a47]] — Simon Willison
