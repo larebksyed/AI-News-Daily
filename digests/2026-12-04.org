@@ -1,0 +1,26 @@
+* AI Digest — 2026-12-04
+
+** Signal (LLM-filtered)
+- Qwen4-35B-A3B represents a notable model release.
+- Intuit and OpenAI collaborate on NightFalcon for workflow security.
+- Pillsbury utilizes AI for legal knowledge access.
+- Gemini API gains mid-conversation instruction capabilities.
+- OpenAI is reportedly facing challenges in raising capital.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://huggingface.co/Qwen/Qwen4-35B-A3B][Qwen4-35B-A3B]] (426pts, 81 comments)
+- [[https://drawsolve.com/blog/building-with-ai][I quit big tech to build with AI]] (341pts, 196 comments)
+- [[https://claude.com/resources/articles/introducing-personal-finance-in-claude][Personal Finance in Claude]] (125pts, 132 comments)
+- [[https://futurism.com/artificial-intelligence/openai-financial-trouble][OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"]] (56pts, 40 comments)
+- [[https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10][Memtest86 v9.10 adds NUMA support for multi-socket servers]] (50pts, 0 comments)
+- [[https://artificialanalysis.ai/models/qwen4-35b-a3b][Qwen4 35B A3B – Artificial Analysis]] (30pts, 1 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://openai.com/index/how-we-measure-alignment][How we measure alignment]] — OpenAI Blog
+- [[https://openai.com/business/customer-stories/intuit][Intuit and OpenAI build NightFalcon to secure complex workflows]] — OpenAI Blog
+- [[https://openai.com/business/customer-stories/pillsbury][Pillsbury is rethinking access to its collective legal knowledge]] — OpenAI Blog
+- [[https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/][Introducing mid-conversation instructions in the Gemini API]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/][The latest AI news we announced in November 2026]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/][3 Gemini holiday trends — and prompts to try]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/][Creating tables and data entry in Datasette (Datasette Advent Day 3)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/3/datasette-graphql/][datasette-graphql 3.1a0]] — Simon Willison
