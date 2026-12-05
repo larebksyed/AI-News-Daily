@@ -1,0 +1,29 @@
+* AI Digest — 2026-12-05
+
+** Signal (LLM-filtered)
+- OpenAI's matrix multiplication paper solved a harder problem in computer science.
+- OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf].
+- Measuring model capabilities for pacing the frontier.
+- C64 3D first person game written in assembly by an LLM.
+- OpenAI Discloses P=BQP to Intelligence Community.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://echo.ls/dots-cwc/][My OpenAI Dot made a discovery without me asking]] (407pts, 166 comments)
+- [[https://spectrum.ieee.org/anthropic-ipo-security][Claude still falls for old jailbreak exploits]] (337pts, 190 comments)
+- [[https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys][How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519]] (202pts, 82 comments)
+- [[https://www.anthropic.com/research/measuring-capabilities-pacing-frontier][Measuring model capabilities for pacing the frontier]] (161pts, 76 comments)
+- [[https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf][OpenAI: Smooth four-dimensional Poincaré conjecture disproved (pdf)]] (144pts, 79 comments)
+- [[https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/][OpenAI's matrix multiplication paper solved a harder problem in computer science]] (135pts, 18 comments)
+- [[https://github.com/needlestack/lest-c64][C64 3D first person game written in assembly by an LLM]] (114pts, 43 comments)
+- [[https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026][OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false]] (97pts, 1 comments)
+- [[https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html][UBS: 3,302 billionaires now hold almost $20T wealth]] (36pts, 53 comments)
+- [[https://twitter.com/MartinShkreli/status/2128941103760220336][OpenAI Discloses P=BQP to Intelligence Community]] (33pts, 9 comments)
+- [[https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman][The Woman Who "Debunked" the Claude-Alpöge Riemann Proof]] (23pts, 0 comments)
+- [[https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f][What broke when I enabled PQC for Git and SSH]] (22pts, 1 comments)
+- [[https://forcechains.jkool.dev/][Show HN: Plastic disk force chain simulator]] (22pts, 8 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://openai.com/index/expanding-ai-access-california-government][Expanding AI access for California’s public servants]] — OpenAI Blog
+- [[https://simonwillison.net/2026/Dec/4/talk-python/][Talk Python: Hello Python 3.15, now we can use 3.11]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/4/datasette-lite/][Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/4/november/][November sponsors-only newsletter]] — Simon Willison
