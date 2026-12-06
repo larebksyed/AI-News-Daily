@@ -1,29 +1,32 @@
-* AI Digest — 2026-12-05
+* AI Digest — 2026-12-06
 
 ** Signal (LLM-filtered)
-- OpenAI's matrix multiplication paper solved a harder problem in computer science.
-- OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf].
-- Measuring model capabilities for pacing the frontier.
-- C64 3D first person game written in assembly by an LLM.
-- OpenAI Discloses P=BQP to Intelligence Community.
+- OpenAI and Anthropic released a joint statement on advances in cryptography.
+- The bitter lesson for agent memory highlights challenges in AI agent development.
+- Plato's Key describes a new method for LLMs to utilize external representations.
+- MAI Transcribe 2.5 represents a notable release in speech recognition.
+- Datasette Agent offers an AI assistant for SQLite data analysis.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://echo.ls/dots-cwc/][My OpenAI Dot made a discovery without me asking]] (407pts, 166 comments)
-- [[https://spectrum.ieee.org/anthropic-ipo-security][Claude still falls for old jailbreak exploits]] (337pts, 190 comments)
-- [[https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys][How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519]] (202pts, 82 comments)
-- [[https://www.anthropic.com/research/measuring-capabilities-pacing-frontier][Measuring model capabilities for pacing the frontier]] (161pts, 76 comments)
-- [[https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf][OpenAI: Smooth four-dimensional Poincaré conjecture disproved (pdf)]] (144pts, 79 comments)
-- [[https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/][OpenAI's matrix multiplication paper solved a harder problem in computer science]] (135pts, 18 comments)
-- [[https://github.com/needlestack/lest-c64][C64 3D first person game written in assembly by an LLM]] (114pts, 43 comments)
-- [[https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026][OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false]] (97pts, 1 comments)
-- [[https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html][UBS: 3,302 billionaires now hold almost $20T wealth]] (36pts, 53 comments)
-- [[https://twitter.com/MartinShkreli/status/2128941103760220336][OpenAI Discloses P=BQP to Intelligence Community]] (33pts, 9 comments)
-- [[https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman][The Woman Who "Debunked" the Claude-Alpöge Riemann Proof]] (23pts, 0 comments)
-- [[https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f][What broke when I enabled PQC for Git and SSH]] (22pts, 1 comments)
-- [[https://forcechains.jkool.dev/][Show HN: Plastic disk force chain simulator]] (22pts, 8 comments)
+- [[https://www.anthropic.com/news/joint-statement-cryptography][Joint statement from Anthropic and OpenAI on recent advances in cryptography]] (1031pts, 707 comments)
+- [[https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals][Anthropic is not living up to its ideals]] (334pts, 226 comments)
+- [[https://hatchery.build/blog/the-bitter-lesson-for-agent-memory][The bitter lesson for agent memory]] (219pts, 75 comments)
+- [[https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/][Claude refuses to share information on Dario Amodei's wife]] (156pts, 82 comments)
+- [[https://oleksgorpynich.com/blog/claude-drone][I gave Claude a $100 drone and some instructions]] (125pts, 36 comments)
+- [[https://github.com/openai/mcpfs][OpenAI mcpfs: MCP Filesystem Tools]] (124pts, 59 comments)
+- [[https://microsoft.ai/news/mai-transcribe-2-5/][MAI Transcribe 2.5: The new frontier of speech recognition]] (92pts, 19 comments)
+- [[https://openai.com/index/joint-statement-recent-advances-cryptography/][Joint statement from OpenAI and Anthropic on recent advances in cryptography]] (90pts, 3 comments)
+- [[https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/][Nepotism at Anthropic]] (48pts, 18 comments)
+- [[https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key][Plato's Key-a rotation and a global scale let an LLM use other's representations]] (44pts, 2 comments)
+- [[https://ghollbeck.github.io/claude-coke-blog/][Claude Coke: Would Al agents buy cocaine from the dark web?]] (42pts, 24 comments)
+- [[https://openidea.sh/en][OpenIDEA – The IDE you know, rebuilt in Rust]] (39pts, 29 comments)
+- [[https://d20bench.com][Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters]] (26pts, 1 comments)
+- [[https://ibexlang.org/polars.html][Show HN: Ibex a C++ engine for Polars and standalone DSL]] (25pts, 7 comments)
+- [[https://openai.com/index/joint-statement-recent-advances-cryptography/][Joint statement from OpenAI and Anthropic on recent advances in cryptography]] (23pts, 4 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://openai.com/index/expanding-ai-access-california-government][Expanding AI access for California’s public servants]] — OpenAI Blog
-- [[https://simonwillison.net/2026/Dec/4/talk-python/][Talk Python: Hello Python 3.15, now we can use 3.11]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/4/datasette-lite/][Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/4/november/][November sponsors-only newsletter]] — Simon Willison
+- [[https://openai.com/index/joint-statement-recent-advances-cryptography][Joint statement from OpenAI and Anthropic on recent advances in cryptography]] — OpenAI Blog
+- [[https://simonwillison.net/2026/Dec/5/datasette-agent/][Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/5/datasette-llm/][datasette-llm 0.2a0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/][Quoting Joint statement from OpenAI and Anthropic]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/5/lawrence-lessig/][Quoting Lawrence Lessig]] — Simon Willison
