@@ -1,20 +1,18 @@
-* AI Digest — 2026-12-07
+* AI Digest — 2026-12-08
 
 ** Signal (LLM-filtered)
-- OpenAI's CFO indicates a misunderstanding of their "$3B ad run rate" calculation.
-- Claude now uses user tokens to assist in generating bug reports.
-- Gemini API now supports mid-conversation system instructions.
-- Learnings from running an LLM honeypot network provide security insights.
+- Google and Kaggle launched an AI Evaluation Intensive program.
+- Anthropic is being sued by Harry Potter publisher for alleged copyright infringement.
+- A new LLM CLI tool integrates reasoning, OpenAI endpoints, and Datasette.
+- A web app enables live transcription via Cohere Transcribe.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://twitter.com/ns123abc/status/2128911006709457268][OpenAI's CFO reveals "$3B ad run rate" was annualized off one day]] (343pts, 195 comments)
-- [[https://twitter.com/game00dev/status/2129709935953076495][Claude now burns your own tokens preparing bug reports for Anthropic]] (278pts, 78 comments)
-- [[https://chetaslua.github.io/pelican-ride/][Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>]] (243pts, 49 comments)
-- [[https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/][Mid-conversation system instructions in the Gemini API]] (93pts, 31 comments)
-- [[https://vectoral.com/blog/llm-honeypot-network][Learnings from running an LLM honeypot network]] (91pts, 18 comments)
-- [[https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246][A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit]] (82pts, 18 comments)
-- [[https://www.cnas.org/publications/reports/sovereign-agents][Sovereign Agents: The Pathway to Irreversible Loss of Control]] (67pts, 45 comments)
+- [[https://freebankmoney.com/][Show HN: Free Bank Money – how I earned $8300 opening US bank accounts]] (32pts, 16 comments)
+- [[https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d][Harry Potter publisher gets £7.2M payout from Anthropic]] (22pts, 7 comments)
+- [[https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html][Privacy Violations in LLMs]] (21pts, 1 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://simonwillison.net/2026/Dec/7/llm-ui-smells/][LLM UI Smells & How to Avoid Them]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/6/datasette-apps/][Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)]] — Simon Willison
+- [[https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/][Join Google and Kaggle’s new AI Evaluation Intensive]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/7/llm/][The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/7/transcribe-2/][A web app for running live transcription through Cohere Transcribe 2]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/7/datasette-llm-2/][datasette-llm 0.3a0]] — Simon Willison
