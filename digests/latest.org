@@ -1,18 +1,27 @@
-* AI Digest — 2026-12-08
+* AI Digest — 2026-12-09
 
 ** Signal (LLM-filtered)
-- Google and Kaggle launched an AI Evaluation Intensive program.
-- Anthropic is being sued by Harry Potter publisher for alleged copyright infringement.
-- A new LLM CLI tool integrates reasoning, OpenAI endpoints, and Datasette.
-- A web app enables live transcription via Cohere Transcribe.
+- Google AI releases Nano Banana 3, its best image model yet.
+- OpenAI discusses its coordinated response to critical vulnerabilities.
+- Anthropic makes a significant payment in a record settlement.
+- Perplexity leverages Codex and Daybreak for AI search.
+- Earshot offers on-device speech-to-text capabilities.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://freebankmoney.com/][Show HN: Free Bank Money – how I earned $8300 opening US bank accounts]] (32pts, 16 comments)
-- [[https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d][Harry Potter publisher gets £7.2M payout from Anthropic]] (22pts, 7 comments)
-- [[https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html][Privacy Violations in LLMs]] (21pts, 1 comments)
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/][Nano Banana 3]] (956pts, 476 comments)
+- [[https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380][Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations]] (557pts, 291 comments)
+- [[https://web.eecs.umich.edu/~paulgrub/essay.html][Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad]] (290pts, 106 comments)
+- [[https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html][Anthropic makes first payment in record £1.1B settlement]] (148pts, 103 comments)
+- [[https://twitter.com/AndrewCurran_/status/2130349842480402538][Anthropic bans cryptography research using Claude]] (30pts, 9 comments)
+- [[https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html][Anthropic restricts Claude AI models from being used to break cryptography]] (25pts, 7 comments)
+- [[https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/][People threatened Anthropic in Claude, Anthropic gave their information to SFPD]] (20pts, 1 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/][Join Google and Kaggle’s new AI Evaluation Intensive]] — Google AI Blog
-- [[https://simonwillison.net/2026/Dec/7/llm/][The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/7/transcribe-2/][A web app for running live transcription through Cohere Transcribe 2]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/7/datasette-llm-2/][datasette-llm 0.3a0]] — Simon Willison
+- [[https://openai.com/index/vulnerability-response-with-ai][Scaling a coordinated response to critical vulnerabilities]] — OpenAI Blog
+- [[https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex][Perplexity builds and secures AI search with Codex and Daybreak]] — OpenAI Blog
+- [[https://blog.google/products-and-platforms/products/search/nano-banana-3-search/][Create and edit images in Search with Nano Banana 3, our best image model yet.]] — Google AI Blog
+- [[https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/][See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/9/dbshare-town/][dbshare.town publishes SQLite databases via AT Protocol and Bluesky]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/8/the-datasette-json-api/][The Datasette JSON API (Datasette Advent Day 8)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/8/earshot/][Earshot: speech to text that stays on your device]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/8/anthropic/][Quoting Anthropic]] — Simon Willison
