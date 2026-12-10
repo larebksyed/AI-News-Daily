@@ -1,27 +1,34 @@
-* AI Digest — 2026-12-09
+* AI Digest — 2026-12-10
 
 ** Signal (LLM-filtered)
-- Google AI releases Nano Banana 3, its best image model yet.
-- OpenAI discusses its coordinated response to critical vulnerabilities.
-- Anthropic makes a significant payment in a record settlement.
-- Perplexity leverages Codex and Daybreak for AI search.
-- Earshot offers on-device speech-to-text capabilities.
+- Kimi K3.1 Pro demonstrates performance comparable to Claude Mythos 5 on cyber ranges.
+- Meta unveils a universal brain model using a single encoder for multiple brain devices.
+- Anthropic launches Explore, an app store for Claude artifacts.
+- OpenAI partners with Moonshot to implement earlier interventions for violence prevention.
+- Google offers trials of its AI Ultra plan within eligible coding agents.
+- Mazda and OpenAI collaborate on rethinking automotive design using AI.
+- A draft US law proposes restricting the publication of open-weight AI models.
+- Running local LLMs like Qwen within Datasette enables data analysis and app building.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/][Nano Banana 3]] (956pts, 476 comments)
-- [[https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380][Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations]] (557pts, 291 comments)
-- [[https://web.eecs.umich.edu/~paulgrub/essay.html][Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad]] (290pts, 106 comments)
-- [[https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html][Anthropic makes first payment in record £1.1B settlement]] (148pts, 103 comments)
-- [[https://twitter.com/AndrewCurran_/status/2130349842480402538][Anthropic bans cryptography research using Claude]] (30pts, 9 comments)
-- [[https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html][Anthropic restricts Claude AI models from being used to break cryptography]] (25pts, 7 comments)
-- [[https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/][People threatened Anthropic in Claude, Anthropic gave their information to SFPD]] (20pts, 1 comments)
+- [[https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges][Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges]] (389pts, 128 comments)
+- [[https://openai.com/index/how-much-water-and-electricity-does-ai-use/][How much water and electricity does AI use?]] (227pts, 246 comments)
+- [[https://www.bbc.com/news/articles/cmg46px4gee7o][Anthropic tries to block Claude from being used to crack security systems]] (220pts, 199 comments)
+- [[https://elm-lang.org/news/proofs-for-free][Proofs for Free]] (197pts, 54 comments)
+- [[https://github.com/facebookresearch/universal-brain][Meta's Universal Brain Model: one encoder for five brain devices, 113k hours]] (142pts, 64 comments)
+- [[https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf][US draft law that could restrict publication of open weights AI models (pdf)]] (108pts, 34 comments)
+- [[https://claude.com/resources/articles/explore-artifacts][Anthropic announces Explore, a Claude artifacts app store]] (104pts, 70 comments)
+- [[https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah][The Last Boring Slide]] (79pts, 81 comments)
+- [[https://lamag.com/technology/hidden-oil-wells/][Oil Wells Hidden in Plain Sight in L.A]] (41pts, 15 comments)
+- [[https://github.com/tiann/iDroid][Run iOS 27 as an App on Android]] (28pts, 4 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://openai.com/index/vulnerability-response-with-ai][Scaling a coordinated response to critical vulnerabilities]] — OpenAI Blog
-- [[https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex][Perplexity builds and secures AI search with Codex and Daybreak]] — OpenAI Blog
-- [[https://blog.google/products-and-platforms/products/search/nano-banana-3-search/][Create and edit images in Search with Nano Banana 3, our best image model yet.]] — Google AI Blog
-- [[https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/][See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.]] — Google AI Blog
-- [[https://simonwillison.net/2026/Dec/9/dbshare-town/][dbshare.town publishes SQLite databases via AT Protocol and Bluesky]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/8/the-datasette-json-api/][The Datasette JSON API (Datasette Advent Day 8)]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/8/earshot/][Earshot: speech to text that stays on your device]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/8/anthropic/][Quoting Anthropic]] — Simon Willison
+- [[https://openai.com/index/violence-interventions-in-chatgpt][OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm]] — OpenAI Blog
+- [[https://openai.com/index/mazda-openai-automotive-design-astra][How Mazda and OpenAI are rethinking automotive design with Astra]] — OpenAI Blog
+- [[https://openai.com/index/how-much-water-and-electricity-does-ai-use][How much water and electricity does AI use?]] — OpenAI Blog
+- [[https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/][Try your Google AI Ultra plan in eligible coding agents]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/][We’re co-designing an AI research assistant for policymakers.]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/10/donate/][PSF Fundraiser campaign for 2026]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/9/running-local-llms/][Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/][datasette-llama-server-mac 1.1.1a0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/9/datasette-llama-server/][datasette-llama-server 0.1a0]] — Simon Willison
