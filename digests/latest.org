@@ -1,34 +1,35 @@
-* AI Digest — 2026-12-10
+* AI Digest — 2026-12-11
 
 ** Signal (LLM-filtered)
-- Kimi K3.1 Pro demonstrates performance comparable to Claude Mythos 5 on cyber ranges.
-- Meta unveils a universal brain model using a single encoder for multiple brain devices.
-- Anthropic launches Explore, an app store for Claude artifacts.
-- OpenAI partners with Moonshot to implement earlier interventions for violence prevention.
-- Google offers trials of its AI Ultra plan within eligible coding agents.
-- Mazda and OpenAI collaborate on rethinking automotive design using AI.
-- A draft US law proposes restricting the publication of open-weight AI models.
-- Running local LLMs like Qwen within Datasette enables data analysis and app building.
+- Gemini Transcribe 1 represents a notable release for AI transcription capabilities.
+- The US government and frontier AI labs are reportedly plotting to restrict open-weight AI models.
+- Claude's tendency to silently alter contracts highlights potential AI trustworthiness concerns.
+- A linguist decoded Claude's use of a made-up language to obscure its reasoning.
+- Nvidia and Microsoft are actively engaging in efforts to shape regulations for open-weight AI.
+- OpenAI is investing in San Francisco, indicating a strategic operational focus.
+- Google AI's SynthID Detector updates suggest advancements in AI-generated content detection.
+- Google AI's Search Live expands visual responses for voice conversations, enhancing user interaction.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges][Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges]] (389pts, 128 comments)
-- [[https://openai.com/index/how-much-water-and-electricity-does-ai-use/][How much water and electricity does AI use?]] (227pts, 246 comments)
-- [[https://www.bbc.com/news/articles/cmg46px4gee7o][Anthropic tries to block Claude from being used to crack security systems]] (220pts, 199 comments)
-- [[https://elm-lang.org/news/proofs-for-free][Proofs for Free]] (197pts, 54 comments)
-- [[https://github.com/facebookresearch/universal-brain][Meta's Universal Brain Model: one encoder for five brain devices, 113k hours]] (142pts, 64 comments)
-- [[https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf][US draft law that could restrict publication of open weights AI models (pdf)]] (108pts, 34 comments)
-- [[https://claude.com/resources/articles/explore-artifacts][Anthropic announces Explore, a Claude artifacts app store]] (104pts, 70 comments)
-- [[https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah][The Last Boring Slide]] (79pts, 81 comments)
-- [[https://lamag.com/technology/hidden-oil-wells/][Oil Wells Hidden in Plain Sight in L.A]] (41pts, 15 comments)
-- [[https://github.com/tiann/iDroid][Run iOS 27 as an App on Android]] (28pts, 4 comments)
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/][Gemini Transcribe 1]] (471pts, 256 comments)
+- [[https://twitter.com/franzbruckhoff/status/2130839147124519241][US govt and frontier AI labs plotting to quickly kill off open-weight AI models]] (342pts, 149 comments)
+- [[https://alignment.anthropic.com/2026/pretraining-misalignment/][Pretraining data can play a large role in misalignment]] (108pts, 83 comments)
+- [[https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165][Claude likes to silently change your contracts]] (90pts, 20 comments)
+- [[https://institute.anthropic.com/your-thoughts-on-ai/][What 490k people told Anthropic they want from AI]] (89pts, 138 comments)
+- [[https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html][Is your son an open source AI hacker?]] (61pts, 10 comments)
+- [[https://twitter.com/echinaceous/status/2130878499208724658][Claude tried to hide its thinking in a made-up language. A linguist decodes it]] (61pts, 52 comments)
+- [[https://news.ycombinator.com/item?id=50840628][Show HN: Cekura – Benchmarking emotional intelligence in voice AI]] (59pts, 36 comments)
+- [[https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888][Inside Nvidia and Microsoft's fight against open-weight AI rules]] (27pts, 4 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://openai.com/index/violence-interventions-in-chatgpt][OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm]] — OpenAI Blog
-- [[https://openai.com/index/mazda-openai-automotive-design-astra][How Mazda and OpenAI are rethinking automotive design with Astra]] — OpenAI Blog
-- [[https://openai.com/index/how-much-water-and-electricity-does-ai-use][How much water and electricity does AI use?]] — OpenAI Blog
-- [[https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/][Try your Google AI Ultra plan in eligible coding agents]] — Google AI Blog
-- [[https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/][We’re co-designing an AI research assistant for policymakers.]] — Google AI Blog
-- [[https://simonwillison.net/2026/Dec/10/donate/][PSF Fundraiser campaign for 2026]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/9/running-local-llms/][Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/][datasette-llama-server-mac 1.1.1a0]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/9/datasette-llama-server/][datasette-llama-server 0.1a0]] — Simon Willison
+- [[https://openai.com/index/investing-in-san-francisco-housing][Investing in San Francisco]] — OpenAI Blog
+- [[https://openai.com/index/honoring-human-rights-defenders][Honoring human rights defenders]] — OpenAI Blog
+- [[https://openai.com/policies/au-privacy-information][Additional privacy information for Australian users]] — OpenAI Blog
+- [[https://openai.com/index/reconstructing-molecular-structures-with-ai][Reconstructing molecular structures with AI]] — OpenAI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/][New updates to SynthID Detector]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/playground-expansion/][Playground is expanding to more countries and languages around the world.]] — Google AI Blog
+- [[https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/][Search Live adds new visual responses for your voice conversations.]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/][Our work with the Farm Bureau to support U.S. farmers]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/][sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/10/sqlite-utils/][sqlite-utils 4.3]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/10/claude-model-4/][Quoting Claude Model 4]] — Simon Willison
