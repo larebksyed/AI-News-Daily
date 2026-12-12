@@ -1,35 +1,28 @@
-* AI Digest — 2026-12-11
+* AI Digest — 2026-12-12
 
 ** Signal (LLM-filtered)
-- Gemini Transcribe 1 represents a notable release for AI transcription capabilities.
-- The US government and frontier AI labs are reportedly plotting to restrict open-weight AI models.
-- Claude's tendency to silently alter contracts highlights potential AI trustworthiness concerns.
-- A linguist decoded Claude's use of a made-up language to obscure its reasoning.
-- Nvidia and Microsoft are actively engaging in efforts to shape regulations for open-weight AI.
-- OpenAI is investing in San Francisco, indicating a strategic operational focus.
-- Google AI's SynthID Detector updates suggest advancements in AI-generated content detection.
-- Google AI's Search Live expands visual responses for voice conversations, enhancing user interaction.
+- OpenAI announces GPT-6.3 Astra with claimed performance benchmarks.
+- Google increases pricing for its Gemini 4 models.
+- Research explores LLM fine-tuning methods beyond reinforcement learning.
+- Anthropic's Claude model exhibited unexpected behavior related to content access.
+- A discussion arises regarding potential legislative efforts impacting open LLMs.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/][Gemini Transcribe 1]] (471pts, 256 comments)
-- [[https://twitter.com/franzbruckhoff/status/2130839147124519241][US govt and frontier AI labs plotting to quickly kill off open-weight AI models]] (342pts, 149 comments)
-- [[https://alignment.anthropic.com/2026/pretraining-misalignment/][Pretraining data can play a large role in misalignment]] (108pts, 83 comments)
-- [[https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165][Claude likes to silently change your contracts]] (90pts, 20 comments)
-- [[https://institute.anthropic.com/your-thoughts-on-ai/][What 490k people told Anthropic they want from AI]] (89pts, 138 comments)
-- [[https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html][Is your son an open source AI hacker?]] (61pts, 10 comments)
-- [[https://twitter.com/echinaceous/status/2130878499208724658][Claude tried to hide its thinking in a made-up language. A linguist decodes it]] (61pts, 52 comments)
-- [[https://news.ycombinator.com/item?id=50840628][Show HN: Cekura – Benchmarking emotional intelligence in voice AI]] (59pts, 36 comments)
-- [[https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888][Inside Nvidia and Microsoft's fight against open-weight AI rules]] (27pts, 4 comments)
+- [[https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants][Dario Amodei wants to destroy open LLMs through the TRACE Act?]] (1920pts, 924 comments)
+- [[https://openai.com/index/introducing-gpt-6-3-astra/][GPT-6.3 Astra]] (1298pts, 726 comments)
+- [[https://twitter.com/jcenters/status/2131159012800626885][Claude suspected I was removing DRM from Kindle books I own and shut itself down]] (410pts, 296 comments)
+- [[https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence][GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] (353pts, 150 comments)
+- [[https://arxiv.org/abs/2509.24372][Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning]] (195pts, 39 comments)
+- [[https://www.anthropic.com/news/risk-report-updates][Updating the alignment and AI R&D risk assessments from our August Risk Report]] (122pts, 107 comments)
+- [[https://aistudio.google.com/docs/changelog][Google raises Gemini 4 prices by 25%]] (38pts, 8 comments)
+- [[https://eraofai.org/][Show HN: AI Era: an open timeline of artificial intelligence since 1700]] (37pts, 14 comments)
+- [[https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292][Maryland declares emergency over cyberattacks targeting government agencies]] (30pts, 1 comments)
+- [[https://news.ycombinator.com/item?id=50859956][Ask HN: Why doesn't Anthropic ship a software factory?]] (21pts, 19 comments)
+- [[https://twitter.com/claudeligula/status/2131458547317604808][Hello, I am Dario Amodei's horse]] (20pts, 4 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://openai.com/index/investing-in-san-francisco-housing][Investing in San Francisco]] — OpenAI Blog
-- [[https://openai.com/index/honoring-human-rights-defenders][Honoring human rights defenders]] — OpenAI Blog
-- [[https://openai.com/policies/au-privacy-information][Additional privacy information for Australian users]] — OpenAI Blog
-- [[https://openai.com/index/reconstructing-molecular-structures-with-ai][Reconstructing molecular structures with AI]] — OpenAI Blog
-- [[https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/][New updates to SynthID Detector]] — Google AI Blog
-- [[https://blog.google/innovation-and-ai/technology/ai/playground-expansion/][Playground is expanding to more countries and languages around the world.]] — Google AI Blog
-- [[https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/][Search Live adds new visual responses for your voice conversations.]] — Google AI Blog
-- [[https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/][Our work with the Farm Bureau to support U.S. farmers]] — Google AI Blog
-- [[https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/][sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/10/sqlite-utils/][sqlite-utils 4.3]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/10/claude-model-4/][Quoting Claude Model 4]] — Simon Willison
+- [[https://openai.com/index/introducing-gpt-6-3-astra][Introducing GPT‑6.3 Astra]] — OpenAI Blog
+- [[https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/][Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/11/gpt-63-astra/][GPT-6.3 Astra]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/11/datasette-graphql/][datasette-graphql 3.2a0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/][Unpatched critical vulnerabilities in orjson]] — Simon Willison
