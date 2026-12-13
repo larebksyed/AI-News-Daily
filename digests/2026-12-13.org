@@ -1,0 +1,23 @@
+* AI Digest — 2026-12-13
+
+** Signal (LLM-filtered)
+- OpenAI claims a proof of the Extended Riemann Hypothesis.
+- OpenAI claims a proof of Schanuel's conjecture.
+- Anthropic employees using newfound wealth to build sprawling doomsday compounds.
+- Claude Ultra Plan now only 10x Pro.
+- Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions.
+- datasette-auth-atproto 0.1
+
+** Hacker News (last 24h, sorted by points)
+- [[https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf][The abc conjecture (pdf)]] (526pts, 495 comments)
+- [[https://math.mit.edu/~drew/erh/][OpenAI's proof of the Extended Riemann Hypothesis passes lean checks]] (290pts, 151 comments)
+- [[https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98][OpenAI reportedly sees major revenue slowdown]] (155pts, 140 comments)
+- [[https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf][OpenAI claims a proof of Schanuel's conjecture (pdf)]] (115pts, 73 comments)
+- [[https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds][Anthropic employees using newfound wealth to build sprawling doomsday compounds]] (66pts, 49 comments)
+- [[https://claude.com/pricing][Claude Ultra Plan now only 10x Pro]] (60pts, 63 comments)
+- [[https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf][Algebraic Independence of Odd Zeta Values (pdf)]] (57pts, 18 comments)
+- [[https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md][Extracting Smart Home Device Firmware with Electromagnetic Fault Injection]] (27pts, 2 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/][Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/][datasette-auth-atproto 0.1]] — Simon Willison
