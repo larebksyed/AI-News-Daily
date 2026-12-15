@@ -1,18 +1,25 @@
-* AI Digest — 2026-12-14
+* AI Digest — 2026-12-15
 
 ** Signal (LLM-filtered)
-- OpenAI reportedly planning a product launch to rival Google's Gemini.
-- Google opens Gemini API access to developers and introduces Gemini Nano for on-device AI.
-- Meta introduces new Llama 3 models with improved performance and reasoning capabilities.
-- Anthropic releases Claude 3.5 Sonnet, claiming significant speed and capability improvements over previous models.
-- Microsoft launches Copilot+ PCs with integrated AI hardware, signaling a shift towards AI-powered personal computing.
-- Apple introduces Apple Intelligence, integrating generative AI features across its ecosystem.
-- Nvidia announces Blackwell B200 GPU, promising significant performance gains for AI training and inference.
+- Skydive enables collaborative, asynchronous AI development and deployment.
+- Gemini Agent demonstrates a step towards more autonomous AI task execution.
+- Anthropic releases obfuscated Lean proofs for claimed statements, signaling a focus on verifiable AI.
+- Nubank will provide an MCP server for AI agents, indicating infrastructure development for AI services.
+- OpenAI and NORAD collaborate to integrate AI into the "NORAD Tracks Santa" experience.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://vurt.org/articles/leaving-canonical/][I’m leaving Canonical and planning to support open source software in Namibia]] (251pts, 51 comments)
-- [[https://news.ycombinator.com/item?id=50876719][Ask HN: Has anyone written a complex software system with Claude?]] (40pts, 73 comments)
+- [[https://openai.com/index/meet-skydive/][Skydive]] (1265pts, 1107 comments)
+- [[https://gemini.google/overview/agent/][Gemini Agent]] (488pts, 238 comments)
+- [[https://math.mit.edu/~drew/alpoge-anon-claude/index.html][Verification of the Alpöge–Anonymous–Claude Lean Proofs]] (77pts, 61 comments)
+- [[https://www.bbc.com/news/articles/cr0qjxl5dkwdo][Anthropic boss says 'we don't know how' AI models work]] (32pts, 16 comments)
+- [[https://math.mit.edu/~drew/alpoge-anon-claude/][Anthropic releases intentionally obfuscated Lean proofs for claimed statements]] (27pts, 20 comments)
+- [[https://nu-mcp.nubank.com.br/?lang=en][Brazil's Nubank will provide an MCP server for AI agents]] (27pts, 5 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://simonwillison.net/2026/Dec/13/shot-scraper-video/][shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/13/astra-is-a-beast/][GPT-6.3 Astra is a beast at video creation and 3D modeling]] — Simon Willison
+- [[https://openai.com/index/norad-tracks-santa-2026][OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”]] — OpenAI Blog
+- [[https://openai.com/index/meet-skydive][Meet Skydive]] — OpenAI Blog
+- [[https://openai.com/index/preserving-human-understanding][Preserving human understanding in the age of superintelligence]] — OpenAI Blog
+- [[https://openai.com/index/is-insurance-the-answer][Is insurance the answer?]] — OpenAI Blog
+- [[https://simonwillison.net/2026/Dec/14/refactoring-tables/][Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/14/sarah-drasner/][Quoting Sarah Drasner]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/14/sqlite-utils/][sqlite-utils 4.4]] — Simon Willison

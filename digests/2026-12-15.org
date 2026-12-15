@@ -1,0 +1,25 @@
+* AI Digest — 2026-12-15
+
+** Signal (LLM-filtered)
+- Skydive enables collaborative, asynchronous AI development and deployment.
+- Gemini Agent demonstrates a step towards more autonomous AI task execution.
+- Anthropic releases obfuscated Lean proofs for claimed statements, signaling a focus on verifiable AI.
+- Nubank will provide an MCP server for AI agents, indicating infrastructure development for AI services.
+- OpenAI and NORAD collaborate to integrate AI into the "NORAD Tracks Santa" experience.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://openai.com/index/meet-skydive/][Skydive]] (1265pts, 1107 comments)
+- [[https://gemini.google/overview/agent/][Gemini Agent]] (488pts, 238 comments)
+- [[https://math.mit.edu/~drew/alpoge-anon-claude/index.html][Verification of the Alpöge–Anonymous–Claude Lean Proofs]] (77pts, 61 comments)
+- [[https://www.bbc.com/news/articles/cr0qjxl5dkwdo][Anthropic boss says 'we don't know how' AI models work]] (32pts, 16 comments)
+- [[https://math.mit.edu/~drew/alpoge-anon-claude/][Anthropic releases intentionally obfuscated Lean proofs for claimed statements]] (27pts, 20 comments)
+- [[https://nu-mcp.nubank.com.br/?lang=en][Brazil's Nubank will provide an MCP server for AI agents]] (27pts, 5 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://openai.com/index/norad-tracks-santa-2026][OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”]] — OpenAI Blog
+- [[https://openai.com/index/meet-skydive][Meet Skydive]] — OpenAI Blog
+- [[https://openai.com/index/preserving-human-understanding][Preserving human understanding in the age of superintelligence]] — OpenAI Blog
+- [[https://openai.com/index/is-insurance-the-answer][Is insurance the answer?]] — OpenAI Blog
+- [[https://simonwillison.net/2026/Dec/14/refactoring-tables/][Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/14/sarah-drasner/][Quoting Sarah Drasner]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/14/sqlite-utils/][sqlite-utils 4.4]] — Simon Willison
