@@ -1,0 +1,37 @@
+* AI Digest — 2026-12-16
+
+** Signal (LLM-filtered)
+- OpenPilot 1.0 represents a notable release in autonomous driving capabilities.
+- The call to Congress highlights a significant industry concern regarding open-source AI.
+- Gemini Decision 2 indicates a potential shift in how major AI models are being evaluated or developed.
+- The substantial increase in Go binary size from Anthropic and OpenAI SDKs points to significant underlying changes in their libraries.
+- Way faster lossless compression with LLMs suggests a practical application and capability enhancement.
+- Evidence from Scaling Agents at Anthropic hints at advancements in agent development and scalability.
+- How Gemini 4 is helping scientists accelerate their research showcases a high-signal application in scientific discovery.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://blog.comma.ai/openpilot1.0/][OpenPilot 1.0]] (734pts, 277 comments)
+- [[https://openintelligence.foundation/protect-open-models/][We call upon Congress to protect open source and open-weight A.I.]] (605pts, 236 comments)
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/][Gemini Decision 2]] (325pts, 94 comments)
+- [[https://jo3-l.dev/posts/chonky-sdk/][The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB]] (188pts, 113 comments)
+- [[https://help.openai.com/en/articles/6825453-chatgpt-release-notes][ChatGPT: Chat, Work and Codex now share usage limits]] (147pts, 102 comments)
+- [[https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/][AI attack tools are making margin calls on tech debt]] (95pts, 59 comments)
+- [[https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/][Way faster lossless compression with LLMs]] (86pts, 30 comments)
+- [[https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant][TIME's CEO Invested in Anthropic Before Amodei Named "Person of the Year"]] (46pts, 11 comments)
+- [[https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia][Disrupting Claude's use in a deceptive recruitment operation for Russia's war]] (43pts, 8 comments)
+- [[https://www.anthropic.com/institute/scaling-agents][Evidence from Scaling Agents at Anthropic]] (34pts, 8 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://openai.com/index/the-judgement-bubble][The judgement bubble]] — OpenAI Blog
+- [[https://openai.com/index/dynamic-weird-machine-programming][Dynamic Weird Machine Programming]] — OpenAI Blog
+- [[https://openai.com/business/customer-stories/meesho-code-review-codex][How Meesho lets AI clear low-risk pull requests]] — OpenAI Blog
+- [[https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/][A more helpful creative agent in Google Flow]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/][How Gemini 4 is helping scientists accelerate their research]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/][How scientists really use AI, according to new data]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/][3 things we learned from 60 million AI interactions]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/16/datasette/][datasette 1.0a49]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/][Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/][datasette-agent-sandbox-sprites 0.1a0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/][datasette-agent-sandbox 0.1a0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/15/datasette-secrets/][datasette-secrets 0.3a1]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/15/hn-50906511/][Ask HN: How do I stop getting dumber]] — Simon Willison
