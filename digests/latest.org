@@ -1,37 +1,28 @@
-* AI Digest — 2026-12-16
+* AI Digest — 2026-12-17
 
 ** Signal (LLM-filtered)
-- OpenPilot 1.0 represents a notable release in autonomous driving capabilities.
-- The call to Congress highlights a significant industry concern regarding open-source AI.
-- Gemini Decision 2 indicates a potential shift in how major AI models are being evaluated or developed.
-- The substantial increase in Go binary size from Anthropic and OpenAI SDKs points to significant underlying changes in their libraries.
-- Way faster lossless compression with LLMs suggests a practical application and capability enhancement.
-- Evidence from Scaling Agents at Anthropic hints at advancements in agent development and scalability.
-- How Gemini 4 is helping scientists accelerate their research showcases a high-signal application in scientific discovery.
+- Gemini Titanium represents a significant advancement in Google's AI capabilities.
+- Opensky offers an open-source alternative to OpenAI's Skydive, indicating a move towards community-driven tools.
+- Gemini Live 1 and Gemini Live Duplex 1 suggest new interactive and conversational AI features.
+- The mention of "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude" hints at notable theoretical breakthroughs in AI.
+- A proposed Safe AI bill could create substantial industry shifts by impacting open-weight models.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://blog.comma.ai/openpilot1.0/][OpenPilot 1.0]] (734pts, 277 comments)
-- [[https://openintelligence.foundation/protect-open-models/][We call upon Congress to protect open source and open-weight A.I.]] (605pts, 236 comments)
-- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/][Gemini Decision 2]] (325pts, 94 comments)
-- [[https://jo3-l.dev/posts/chonky-sdk/][The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB]] (188pts, 113 comments)
-- [[https://help.openai.com/en/articles/6825453-chatgpt-release-notes][ChatGPT: Chat, Work and Codex now share usage limits]] (147pts, 102 comments)
-- [[https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/][AI attack tools are making margin calls on tech debt]] (95pts, 59 comments)
-- [[https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/][Way faster lossless compression with LLMs]] (86pts, 30 comments)
-- [[https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant][TIME's CEO Invested in Anthropic Before Amodei Named "Person of the Year"]] (46pts, 11 comments)
-- [[https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia][Disrupting Claude's use in a deceptive recruitment operation for Russia's war]] (43pts, 8 comments)
-- [[https://www.anthropic.com/institute/scaling-agents][Evidence from Scaling Agents at Anthropic]] (34pts, 8 comments)
+- [[https://news.ycombinator.com/item?id=50927814][I don't want your goddamn Claude output]] (1329pts, 596 comments)
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/][Gemini Titanium]] (672pts, 310 comments)
+- [[https://github.com/saadkamal/opensky][Opensky – Open-source alternative to OpenAI Skydive]] (479pts, 121 comments)
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/][Gemini Live 1 and Gemini Live Duplex 1]] (278pts, 110 comments)
+- [[https://wisdomtable.ai/][Show HN: I'm 80 and built a wisdom playground with AI]] (218pts, 46 comments)
+- [[https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html][Further theorems beyond the 41 dropped by Alpöge–Anon–Claude]] (145pts, 102 comments)
+- [[https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy][Why I believe Anthropic is not trustworthy]] (127pts, 59 comments)
+- [[https://openai.com/index/dynamic-weird-machine-programming/][Dynamic Weird Machine Programming]] (103pts, 57 comments)
+- [[https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/][Condemn Alpöge and Anthropic's anti-scientific behavior]] (74pts, 43 comments)
+- [[https://www.anthropic.com/research/economic-index-december-2026-report][Anthropic Economic Index report: Undercurrents]] (47pts, 65 comments)
+- [[https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf][Safe AI bill would make frontier open weight models infeasible (pdf)]] (25pts, 12 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://openai.com/index/the-judgement-bubble][The judgement bubble]] — OpenAI Blog
-- [[https://openai.com/index/dynamic-weird-machine-programming][Dynamic Weird Machine Programming]] — OpenAI Blog
-- [[https://openai.com/business/customer-stories/meesho-code-review-codex][How Meesho lets AI clear low-risk pull requests]] — OpenAI Blog
-- [[https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/][A more helpful creative agent in Google Flow]] — Google AI Blog
-- [[https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/][How Gemini 4 is helping scientists accelerate their research]] — Google AI Blog
-- [[https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/][How scientists really use AI, according to new data]] — Google AI Blog
-- [[https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/][3 things we learned from 60 million AI interactions]] — Google AI Blog
-- [[https://simonwillison.net/2026/Dec/16/datasette/][datasette 1.0a49]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/][Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/][datasette-agent-sandbox-sprites 0.1a0]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/][datasette-agent-sandbox 0.1a0]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/15/datasette-secrets/][datasette-secrets 0.3a1]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/15/hn-50906511/][Ask HN: How do I stop getting dumber]] — Simon Willison
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/][Advancing frontier cyber defense with Gemini Titanium]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/16/datasette-enrichments/][Datasette Enrichments (Datasette Advent Day 16)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/16/datasette-enrichments/][datasette-enrichments 0.7a0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/][xkcd 3338: Internet Friends]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/16/sighting-420517649/][California Brown Pelican]] — Simon Willison
