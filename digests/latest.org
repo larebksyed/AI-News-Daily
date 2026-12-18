@@ -1,28 +1,25 @@
-* AI Digest — 2026-12-17
+* AI Digest — 2026-12-18
 
 ** Signal (LLM-filtered)
-- Gemini Titanium represents a significant advancement in Google's AI capabilities.
-- Opensky offers an open-source alternative to OpenAI's Skydive, indicating a move towards community-driven tools.
-- Gemini Live 1 and Gemini Live Duplex 1 suggest new interactive and conversational AI features.
-- The mention of "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude" hints at notable theoretical breakthroughs in AI.
-- A proposed Safe AI bill could create substantial industry shifts by impacting open-weight models.
+- Google disabled billing for two companies due to suspected Gemini terms violations.
+- Introducing EmbeddingGemma for Biomedicine from Google AI.
+- Show HN: An ML engineer agent that topped OpenAI's MLE-bench.
+- Show HN: Whiteboard (YC W26) for code review of large PRs.
+- Show HN: A 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://news.ycombinator.com/item?id=50927814][I don't want your goddamn Claude output]] (1329pts, 596 comments)
-- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/][Gemini Titanium]] (672pts, 310 comments)
-- [[https://github.com/saadkamal/opensky][Opensky – Open-source alternative to OpenAI Skydive]] (479pts, 121 comments)
-- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/][Gemini Live 1 and Gemini Live Duplex 1]] (278pts, 110 comments)
-- [[https://wisdomtable.ai/][Show HN: I'm 80 and built a wisdom playground with AI]] (218pts, 46 comments)
-- [[https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html][Further theorems beyond the 41 dropped by Alpöge–Anon–Claude]] (145pts, 102 comments)
-- [[https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy][Why I believe Anthropic is not trustworthy]] (127pts, 59 comments)
-- [[https://openai.com/index/dynamic-weird-machine-programming/][Dynamic Weird Machine Programming]] (103pts, 57 comments)
-- [[https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/][Condemn Alpöge and Anthropic's anti-scientific behavior]] (74pts, 43 comments)
-- [[https://www.anthropic.com/research/economic-index-december-2026-report][Anthropic Economic Index report: Undercurrents]] (47pts, 65 comments)
-- [[https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf][Safe AI bill would make frontier open weight models infeasible (pdf)]] (25pts, 12 comments)
+- [[https://news.ycombinator.com/item?id=50936177][Ask HN: Google disabled my company's billing mail out of the blue]] (671pts, 262 comments)
+- [[https://www.anthropic.com/conjectures][Claude Conjectures]] (550pts, 323 comments)
+- [[https://canarics.com/blog/google-suspended-our-gcp-project][Google suspended our whole GCP project on a suspected Gemini terms violation]] (423pts, 188 comments)
+- [[https://openii.gs/][Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM]] (54pts, 16 comments)
+- [[https://whiteboard.build/][Show HN: Whiteboard (YC W26) – code review for the 10k-line PR]] (47pts, 19 comments)
+- [[https://www.impulselabs.ai/][Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench]] (29pts, 3 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/][Advancing frontier cyber defense with Gemini Titanium]] — Google AI Blog
-- [[https://simonwillison.net/2026/Dec/16/datasette-enrichments/][Datasette Enrichments (Datasette Advent Day 16)]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/16/datasette-enrichments/][datasette-enrichments 0.7a0]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/][xkcd 3338: Internet Friends]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/16/sighting-420517649/][California Brown Pelican]] — Simon Willison
+- [[https://openai.com/index/global-post-election-report][Global post-election report]] — OpenAI Blog
+- [[https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/][Introducing EmbeddingGemma for Biomedicine]] — Google AI Blog
+- [[https://blog.google/products-and-platforms/products/search/google-finance-ios-app/][Try the new Google Finance app on iOS for real-time market data and instant insights.]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/][What artists taught us about creative tools in 2026]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/18/gilad-edelman/][Quoting Gilad Edelman]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/][UK mountains in the Grand Canyon]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/17/datasette-paper/][Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)]] — Simon Willison

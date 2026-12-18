@@ -1,0 +1,25 @@
+* AI Digest — 2026-12-18
+
+** Signal (LLM-filtered)
+- Google disabled billing for two companies due to suspected Gemini terms violations.
+- Introducing EmbeddingGemma for Biomedicine from Google AI.
+- Show HN: An ML engineer agent that topped OpenAI's MLE-bench.
+- Show HN: Whiteboard (YC W26) for code review of large PRs.
+- Show HN: A 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://news.ycombinator.com/item?id=50936177][Ask HN: Google disabled my company's billing mail out of the blue]] (671pts, 262 comments)
+- [[https://www.anthropic.com/conjectures][Claude Conjectures]] (550pts, 323 comments)
+- [[https://canarics.com/blog/google-suspended-our-gcp-project][Google suspended our whole GCP project on a suspected Gemini terms violation]] (423pts, 188 comments)
+- [[https://openii.gs/][Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM]] (54pts, 16 comments)
+- [[https://whiteboard.build/][Show HN: Whiteboard (YC W26) – code review for the 10k-line PR]] (47pts, 19 comments)
+- [[https://www.impulselabs.ai/][Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench]] (29pts, 3 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://openai.com/index/global-post-election-report][Global post-election report]] — OpenAI Blog
+- [[https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/][Introducing EmbeddingGemma for Biomedicine]] — Google AI Blog
+- [[https://blog.google/products-and-platforms/products/search/google-finance-ios-app/][Try the new Google Finance app on iOS for real-time market data and instant insights.]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/][What artists taught us about creative tools in 2026]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/18/gilad-edelman/][Quoting Gilad Edelman]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/][UK mountains in the Grand Canyon]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/17/datasette-paper/][Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)]] — Simon Willison
