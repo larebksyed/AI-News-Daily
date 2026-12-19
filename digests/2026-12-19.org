@@ -1,0 +1,32 @@
+* AI Digest — 2026-12-19
+
+** Signal (LLM-filtered)
+- GPT-Live-1.2 introduces full-duplex video capability.
+- Anthropic's Rattle Language shows significant potential despite parsing bugs.
+- Gemini Helium represents a notable advancement from Google.
+- Muse Video 2 is a significant release in AI video generation.
+- OpenAI details the construction of Intelligent UI in ChatGPT.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/][Gemini Helium]] (655pts, 540 comments)
+- [[https://github.com/anthropics/rattle][Anthropic's Rattle Language]] (621pts, 371 comments)
+- [[https://openai.com/index/introducing-gpt-live-1-2/][GPT‑Live‑1.2 with full-duplex video]] (424pts, 193 comments)
+- [[https://modulovalue.com/blog/bugs-in-a-verified-parser/][Three bugs in Anthropic's verified Rattle parser]] (394pts, 92 comments)
+- [[https://www.anthropic.com/news/expanding-safeguards-ai-research][Expanding our safeguards on AI research]] (301pts, 254 comments)
+- [[https://github.com/emberian/swarmholler][Swarmholler: Search Anna's Archive and other book and paper catalogs offline]] (259pts, 18 comments)
+- [[https://news.ycombinator.com/item?id=50960937][Ask HN: How can one help improve open models?]] (119pts, 37 comments)
+- [[https://docs.cloud.google.com/gemini/platform/models/gemini/helium][Gemini Helium]] (88pts, 20 comments)
+- [[https://dev.meta.ai/models/muse-video][Muse Video 2]] (81pts, 65 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://openai.com/index/human-oversight-of-ai-research][Staying in the loop: Measuring human oversight of agent-mediated AI research]] — OpenAI Blog
+- [[https://openai.com/index/how-we-built-intelligent-ui][How we built Intelligent UI in ChatGPT]] — OpenAI Blog
+- [[https://openai.com/index/introducing-gpt-live-1-2][Introducing GPT-Live-1.2 with full-duplex video]] — OpenAI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/][Google’s 2026 year in review: Research breakthroughs for the agentic era]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/18/search-open-data-portals/][Search open data portals and import data into Datasette (Datasette Advent Day 18)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/18/datasette-import-from-url/][datasette-import-from-url 0.1a1]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/18/datasette-open-data-search/][datasette-open-data-search 0.1a0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/18/ijson-pyodide/][ijson-pyodide 3.6.0.post1]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/][datasette-unsafe-root-for-all 0.1a0]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/18/hang-xu/][Quoting Hang Xu]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/][llm-openai-via-codex 0.1a1]] — Simon Willison
