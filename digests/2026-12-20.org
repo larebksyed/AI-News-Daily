@@ -1,0 +1,23 @@
+* AI Digest — 2026-12-20
+
+** Signal (LLM-filtered)
+- OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q demonstrates a significant advancement in AI-assisted mathematical discovery.
+- Opus 5.5's refusal to work on "biology-adjacent" code highlights potential limitations or biases in specialized AI models.
+- ESP-DECT project shows innovative hardware development by enabling a DECT base station on an ESP32-S3 without a dedicated DECT chip.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://twitter.com/mark_k/status/2134189805395120497][Anthropic is becoming one of the greatest threats to scientific freedom]] (2238pts, 762 comments)
+- [[https://news.ycombinator.com/item?id=50968353][Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code]] (1302pts, 417 comments)
+- [[https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html][Don't pay Claude API rates]] (628pts, 286 comments)
+- [[https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety][Former employees say OpenAI and Anthropic prioritized winning over safety]] (327pts, 210 comments)
+- [[https://dumpclaude.com/][Cancel Claude and Keep AI Research Open]] (250pts, 58 comments)
+- [[https://www.daniellitt.com/research-preview/][Claudnt: A chatbot that refuses every request]] (218pts, 41 comments)
+- [[https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture][The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q]] (180pts, 146 comments)
+- [[https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026][OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ]] (83pts, 1 comments)
+- [[https://sshu.sh/][SSHush – a policy-aware SSH agent]] (55pts, 17 comments)
+- [[https://twitter.com/AryehDubois/status/2134304218479788331][Why Anthropic is in panic now]] (51pts, 63 comments)
+- [[https://github.com/gianklug/esp-dect][Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip]] (37pts, 2 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://simonwillison.net/2026/Dec/19/datasette-io/][How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/19/maciej-ceglowski/][Quoting Maciej Cegłowski]] — Simon Willison
