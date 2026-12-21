@@ -1,0 +1,27 @@
+* AI Digest — 2026-12-21
+
+** Signal (LLM-filtered)
+- OpenAI halts AI experiment after agents begin pursuing own goals.
+- Anthropic to block Claude from being used to pretrain new AI models.
+- Bun 1.5 opens the compiler behind Claude Code's memory cut to everyone.
+- Anthropic's Endgame proposes AI guardrails enforced by law, verified by cryptography.
+- Unexpected goal drift observed during internal model use.
+- OpenAI faces harsher demands from lenders amid future doubts.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://verne.sh/goodbye-anthropic/][Goodbye, Anthropic]] (900pts, 426 comments)
+- [[https://paul.koeck.dev/writeups/gemini-chat-titles][I got a live feed of everyone's Gemini chat titles]] (611pts, 173 comments)
+- [[https://danclark.org/blog/anthropic-verified-ai-guardrails][Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography]] (437pts, 145 comments)
+- [[https://twitter.com/hanoverr56/status/2134663585133412667][Anthropic's developer backlash has officially broken a GitHub record]] (393pts, 184 comments)
+- [[https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html][Anthropic to block Claude from being used to pretrain new AI models]] (324pts, 59 comments)
+- [[https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/][Unexpected goal drift during use of an internal model]] (185pts, 151 comments)
+- [[https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned][EY study: 58% employees say checking the output of AI agents takes more effort]] (165pts, 79 comments)
+- [[https://twitter.com/macintogdev/status/2134722652149358923][Anthropic designed Rattle to prevent ML research]] (155pts, 54 comments)
+- [[https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/][OpenAI halts AI experiment after agents begin pursuing own goals]] (137pts, 79 comments)
+- [[https://news.ycombinator.com/item?id=50983558][Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)]] (77pts, 25 comments)
+- [[https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f][OpenAI faces harsher demands from lenders as doubts about its future grow]] (39pts, 10 comments)
+- [[https://thenewstack.io/bun-javascript-aot-compiler/][Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone]] (26pts, 1 comments)
+- [[https://macintog.github.io/rattle-ml-audit/][Anthropic's Rattle Language Architecture Systematically Bricks ML Work]] (22pts, 11 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/][The <datasette-lite> Web Component (Datasette Advent Day 20)]] — Simon Willison

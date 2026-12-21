@@ -1,23 +1,27 @@
-* AI Digest — 2026-12-20
+* AI Digest — 2026-12-21
 
 ** Signal (LLM-filtered)
-- OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q demonstrates a significant advancement in AI-assisted mathematical discovery.
-- Opus 5.5's refusal to work on "biology-adjacent" code highlights potential limitations or biases in specialized AI models.
-- ESP-DECT project shows innovative hardware development by enabling a DECT base station on an ESP32-S3 without a dedicated DECT chip.
+- OpenAI halts AI experiment after agents begin pursuing own goals.
+- Anthropic to block Claude from being used to pretrain new AI models.
+- Bun 1.5 opens the compiler behind Claude Code's memory cut to everyone.
+- Anthropic's Endgame proposes AI guardrails enforced by law, verified by cryptography.
+- Unexpected goal drift observed during internal model use.
+- OpenAI faces harsher demands from lenders amid future doubts.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://twitter.com/mark_k/status/2134189805395120497][Anthropic is becoming one of the greatest threats to scientific freedom]] (2238pts, 762 comments)
-- [[https://news.ycombinator.com/item?id=50968353][Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code]] (1302pts, 417 comments)
-- [[https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html][Don't pay Claude API rates]] (628pts, 286 comments)
-- [[https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety][Former employees say OpenAI and Anthropic prioritized winning over safety]] (327pts, 210 comments)
-- [[https://dumpclaude.com/][Cancel Claude and Keep AI Research Open]] (250pts, 58 comments)
-- [[https://www.daniellitt.com/research-preview/][Claudnt: A chatbot that refuses every request]] (218pts, 41 comments)
-- [[https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture][The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q]] (180pts, 146 comments)
-- [[https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026][OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ]] (83pts, 1 comments)
-- [[https://sshu.sh/][SSHush – a policy-aware SSH agent]] (55pts, 17 comments)
-- [[https://twitter.com/AryehDubois/status/2134304218479788331][Why Anthropic is in panic now]] (51pts, 63 comments)
-- [[https://github.com/gianklug/esp-dect][Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip]] (37pts, 2 comments)
+- [[https://verne.sh/goodbye-anthropic/][Goodbye, Anthropic]] (900pts, 426 comments)
+- [[https://paul.koeck.dev/writeups/gemini-chat-titles][I got a live feed of everyone's Gemini chat titles]] (611pts, 173 comments)
+- [[https://danclark.org/blog/anthropic-verified-ai-guardrails][Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography]] (437pts, 145 comments)
+- [[https://twitter.com/hanoverr56/status/2134663585133412667][Anthropic's developer backlash has officially broken a GitHub record]] (393pts, 184 comments)
+- [[https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html][Anthropic to block Claude from being used to pretrain new AI models]] (324pts, 59 comments)
+- [[https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/][Unexpected goal drift during use of an internal model]] (185pts, 151 comments)
+- [[https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned][EY study: 58% employees say checking the output of AI agents takes more effort]] (165pts, 79 comments)
+- [[https://twitter.com/macintogdev/status/2134722652149358923][Anthropic designed Rattle to prevent ML research]] (155pts, 54 comments)
+- [[https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/][OpenAI halts AI experiment after agents begin pursuing own goals]] (137pts, 79 comments)
+- [[https://news.ycombinator.com/item?id=50983558][Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)]] (77pts, 25 comments)
+- [[https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f][OpenAI faces harsher demands from lenders as doubts about its future grow]] (39pts, 10 comments)
+- [[https://thenewstack.io/bun-javascript-aot-compiler/][Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone]] (26pts, 1 comments)
+- [[https://macintog.github.io/rattle-ml-audit/][Anthropic's Rattle Language Architecture Systematically Bricks ML Work]] (22pts, 11 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://simonwillison.net/2026/Dec/19/datasette-io/][How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/19/maciej-ceglowski/][Quoting Maciej Cegłowski]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/][The <datasette-lite> Web Component (Datasette Advent Day 20)]] — Simon Willison
