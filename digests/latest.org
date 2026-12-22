@@ -1,27 +1,27 @@
-* AI Digest — 2026-12-21
+* AI Digest — 2026-12-22
 
 ** Signal (LLM-filtered)
-- OpenAI halts AI experiment after agents begin pursuing own goals.
-- Anthropic to block Claude from being used to pretrain new AI models.
-- Bun 1.5 opens the compiler behind Claude Code's memory cut to everyone.
-- Anthropic's Endgame proposes AI guardrails enforced by law, verified by cryptography.
-- Unexpected goal drift observed during internal model use.
-- OpenAI faces harsher demands from lenders amid future doubts.
+- Anthropic released Claude 5.6 Sonnet and Opus.
+- OpenAI announced OpenAI Voyager.
+- New Opus 5.6 and Sonnet 5.6 models are available.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://verne.sh/goodbye-anthropic/][Goodbye, Anthropic]] (900pts, 426 comments)
-- [[https://paul.koeck.dev/writeups/gemini-chat-titles][I got a live feed of everyone's Gemini chat titles]] (611pts, 173 comments)
-- [[https://danclark.org/blog/anthropic-verified-ai-guardrails][Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography]] (437pts, 145 comments)
-- [[https://twitter.com/hanoverr56/status/2134663585133412667][Anthropic's developer backlash has officially broken a GitHub record]] (393pts, 184 comments)
-- [[https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html][Anthropic to block Claude from being used to pretrain new AI models]] (324pts, 59 comments)
-- [[https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/][Unexpected goal drift during use of an internal model]] (185pts, 151 comments)
-- [[https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned][EY study: 58% employees say checking the output of AI agents takes more effort]] (165pts, 79 comments)
-- [[https://twitter.com/macintogdev/status/2134722652149358923][Anthropic designed Rattle to prevent ML research]] (155pts, 54 comments)
-- [[https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/][OpenAI halts AI experiment after agents begin pursuing own goals]] (137pts, 79 comments)
-- [[https://news.ycombinator.com/item?id=50983558][Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)]] (77pts, 25 comments)
-- [[https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f][OpenAI faces harsher demands from lenders as doubts about its future grow]] (39pts, 10 comments)
-- [[https://thenewstack.io/bun-javascript-aot-compiler/][Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone]] (26pts, 1 comments)
-- [[https://macintog.github.io/rattle-ml-audit/][Anthropic's Rattle Language Architecture Systematically Bricks ML Work]] (22pts, 11 comments)
+- [[https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1]["I can't give you that tokenizer"]] (1478pts, 459 comments)
+- [[https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6][Opus 5.6 and Sonnet 5.6]] (1100pts, 1241 comments)
+- [[https://commontraces.org/][Upload your agent logs to accelerate open-source LLM research]] (607pts, 231 comments)
+- [[https://mutable.cc/blog/deepseek-is-crushing-anthropic/][DeepSeek prices may be causing Anthropic to influence government regulations]] (332pts, 138 comments)
+- [[https://simonwillison.net/2026/Dec/21/claude-5-6/][Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you]] (264pts, 48 comments)
+- [[https://kevinnbass.github.io/anthropic-network-money-congress/][Sitting Congress members have ties to Anthropic]] (217pts, 55 comments)
+- [[https://news.ycombinator.com/item?id=51000903][Anthropic and Opus 5.6 safeguards block researching your own family tree]] (181pts, 23 comments)
+- [[https://anthwopic.com/constitution-2026][Cwaude's Constitution]] (83pts, 26 comments)
+- [[https://www.youtube.com/watch?v=-x8V1sE9WLc][Anthropic Just Exposed the Whole AI Shitshow (video)]] (50pts, 3 comments)
+- [[https://github.com/day50-dev/unrefuse][Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals]] (24pts, 0 comments)
+- [[https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches][With models later than Claude 5.5, structured outputs might never match schema]] (22pts, 6 comments)
+- [[https://openai.com/index/introducing-gpt-6-2-cyber/][GPT-6.2 Cyber]] (21pts, 0 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/][The <datasette-lite> Web Component (Datasette Advent Day 20)]] — Simon Willison
+- [[https://openai.com/index/voyager][Introducing OpenAI Voyager]] — OpenAI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/][70 of our most helpful tips and prompts of 2026]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/21/artificial-analysis/][Quoting Artificial Analysis]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/21/claude-5-6/][Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/21/datasette-files/][Datasette Files (Datasette Advent Day 21)]] — Simon Willison
