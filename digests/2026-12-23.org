@@ -1,0 +1,34 @@
+* AI Digest — 2026-12-23
+
+** Signal (LLM-filtered)
+- Google's Gemini has returned to the frontier of AI capabilities.
+- Cloudflare's Responsible AI page now acknowledges training LLMs on user data.
+- Anthropic is actively addressing the trust challenges in AI development.
+- OpenAI provided an update on its safety case approach.
+- Uncensored AI models have demonstrated superior performance against leading benchmarks.
+- Anthropic has implemented mandatory data retention policies for all Claude plans.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/][Google got Gemini back to the frontier]] (349pts, 156 comments)
+- [[https://news.ycombinator.com/item?id=51016411][Cloudflare's Responsible AI page stops saying they don't train LLMs on your data]] (335pts, 31 comments)
+- [[https://news.ycombinator.com/item?id=51010557][Anthropic is speedrunning the "trust" problem]] (313pts, 167 comments)
+- [[https://github.com/anthropics/crypto-notes][Anthropic's Crypto-Notes]] (189pts, 72 comments)
+- [[https://news.ycombinator.com/item?id=51017485][Ask HN: AI Labs, are there adults in the room?]] (72pts, 89 comments)
+- [[https://openai.com/index/openai-safety-cases-update/][An update on OpenAI's approach to safety cases]] (69pts, 22 comments)
+- [[https://twitter.com/VaibhavLab/status/2134883562709303615][Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein]] (55pts, 4 comments)
+- [[https://plicara.ai/essays/bitter-lesson-still-upon-us/][The bitter lesson is still upon us]] (50pts, 18 comments)
+- [[https://github.com/utmapp/UTM/releases/tag/v5.0.8][UTM 5 brings snapshots and disposable VMs to Apple Virtualization]] (41pts, 1 comments)
+- [[https://twitter.com/hanoverr56/status/2135361927698071914]["Anthropic has officially started worshiping Claude"]] (30pts, 6 comments)
+- [[https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models][Anthropic makes data retention mandatory on all Claude plans]] (30pts, 1 comments)
+- [[https://www.tomshardware.com/pc-components/ram/ddr6-ram-shrinks-by-44-percent-while-delivering-4x-ddr5s-baseline-bandwidth-jedec-previews-12-8-gt-s-modules-with-up-to-1-terabyte-of-capacity-per-slot][DDR6 RAM shrinks by 44% while delivering 4 times more bandwidth than DDR5]] (28pts, 2 comments)
+- [[https://twitter.com/petrroyce/status/2135263500184281541][Anthropic wants a two tier society]] (24pts, 2 comments)
+- [[https://silkcompute.com/][Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3]] (22pts, 1 comments)
+- [[https://www.reddit.com/r/Anthropic/comments/1yqny7n/do_not_use_opus_56_for_science/][„Do not use Opus 5.6 for science"]] (22pts, 1 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://openai.com/index/chatgpt-financial-services-updates][The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra]] — OpenAI Blog
+- [[https://openai.com/index/openai-safety-cases-update][An update on OpenAI’s approach to safety cases]] — OpenAI Blog
+- [[https://simonwillison.net/2026/Dec/22/opentelemetry-traces/][Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/22/datasette-export-database/][datasette-export-database 0.3a3]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/22/llm-anthropic/][llm-anthropic 0.32]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/22/asgi-gzip/][asgi-gzip 0.4]] — Simon Willison
