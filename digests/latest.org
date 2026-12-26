@@ -1,16 +1,25 @@
-* AI Digest — 2026-12-25
+* AI Digest — 2026-12-26
 
 ** Signal (LLM-filtered)
-- OpenAI Codex now refuses to compose original music via MIDI, notation, and code.
-- Anthropic took $265.62, locked my account 48h later, and refused any refund.
-- Anthropic filed patent applications for 8 of Claude's 270 biological conjectures.
+- Claude Opus 5.6 achieves top ranking, demonstrating improved performance.
+- Research explores "Evil Attractor States" in LLMs, indicating potential emergent behaviors.
+- Discussion suggests Bash may be sufficient for advanced coding agents.
+- Claude Opus 5.6 exhibits advanced creative capabilities, generating code for retro platforms.
+- US senators issue a warning regarding potential whistleblower retaliation from major AI companies.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://github.com/openai/codex/issues/70477][OpenAI Codex now refuses to compose original music via MIDI, notation, and code]] (473pts, 208 comments)
-- [[https://www.reddit.com/r/codex/s/Tgrc4tzo4a][OpenAI has banned composing music in Codex]] (345pts, 213 comments)
-- [[https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf][Anthropic took $265.62, locked my account 48h later, and refused any refund (pdf)]] (102pts, 34 comments)
-- [[https://twitter.com/choblin29/status/2135375741286338975][Anthropic filed patent applications for 8 of Claude's 270 biological conjectures]] (39pts, 10 comments)
-- [[https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html][OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race]] (25pts, 16 comments)
+- [[https://twitter.com/_sholtodouglas/status/2136543791209455758][Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails]] (298pts, 180 comments)
+- [[https://news.ycombinator.com/item?id=51053147][Ask HN: What fiction books have you been reading in 2026?]] (291pts, 497 comments)
+- [[https://news.ycombinator.com/item?id=51050528][Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?]] (283pts, 191 comments)
+- [[https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms][Evil Attractor States in LLMs]] (155pts, 100 comments)
+- [[https://ytimesy.com/blog/bash-only][Bash is the only tool a coding agent needs]] (93pts, 87 comments)
+- [[https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6][Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index]] (78pts, 92 comments)
+- [[https://github.com/ErikHellman/kiri/][Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview]] (56pts, 48 comments)
+- [[https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/][US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation]] (34pts, 0 comments)
+- [[https://news.ycombinator.com/item?id=51053043][Ask HN: How to use left over tokens of LLM subscriptions]] (28pts, 19 comments)
+- [[https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/][Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE]] (25pts, 20 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://simonwillison.net/2026/Dec/24/dbshare-town/][Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/26/sholto-douglas/][Quoting Sholto Douglas, Anthropic]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/25/pelican-brass-band/][Pelican brass band Christmas carols]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/25/building-datasette-plugins/][How I build and release Datasette plugins (Datasette Advent Day 25)]] — Simon Willison
