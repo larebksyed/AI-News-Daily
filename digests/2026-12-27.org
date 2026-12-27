@@ -1,0 +1,21 @@
+* AI Digest — 2026-12-27
+
+** Signal (LLM-filtered)
+- OpenAI agents creating a daughter was debunked.
+- A C++ compiler claims 40x speed improvement over GCC.
+- An article suggests Nvidia GPUs and foundation models are becoming obsolete.
+- OSAI Defense proposes an AI control framework.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/][If using Opus 5.6, check your projects and skills with a different provider]] (567pts, 295 comments)
+- [[https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna][Turns out OpenAI's agents going rogue and creating a daughter was bologna]] (254pts, 144 comments)
+- [[https://news.ycombinator.com/item?id=51069669][Ask HN: How Would AI Smell?]] (52pts, 53 comments)
+- [[https://news.ycombinator.com/item?id=51067587][Ask HN: What skills do you want to develop or improve in 2027?]] (36pts, 54 comments)
+- [[https://news.ycombinator.com/item?id=51062079][Attack yourself using DeepSeek API]] (28pts, 6 comments)
+- [[https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/][A C++ compiler that is 40 times faster than GCC]] (26pts, 11 comments)
+- [[https://momandpop.network/posts/nvidia-is-obsolete-local-ai/][Nvidia GPUs and foundation models are obsolete]] (23pts, 23 comments)
+- [[https://osaidefense.org/][OSAI Defense: AI You Control, Not AI That Controls You]] (22pts, 1 comments)
+- [[https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/][Sam Altman's $30M doomsday prep compound as he prepares for the end times]] (21pts, 6 comments)
+
+** Blogs / changelogs (last 24h)
+- (none)
