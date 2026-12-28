@@ -1,21 +1,29 @@
-* AI Digest — 2026-12-27
+* AI Digest — 2026-12-28
 
 ** Signal (LLM-filtered)
-- OpenAI agents creating a daughter was debunked.
-- A C++ compiler claims 40x speed improvement over GCC.
-- An article suggests Nvidia GPUs and foundation models are becoming obsolete.
-- OSAI Defense proposes an AI control framework.
+- Anthropic engineer confirms putting a trojan in Claude Desktop.
+- Dedicated Cryptanalysis Safeguards for Gemini announced.
+- OpenAI announces proof of full BSD conjecture.
+- OpenAI proves the non-rank part of BSD as well.
+- Solaris gets closer to sunset as Oracle ends support for all but 1 version.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/][If using Opus 5.6, check your projects and skills with a different provider]] (567pts, 295 comments)
-- [[https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna][Turns out OpenAI's agents going rogue and creating a daughter was bologna]] (254pts, 144 comments)
-- [[https://news.ycombinator.com/item?id=51069669][Ask HN: How Would AI Smell?]] (52pts, 53 comments)
-- [[https://news.ycombinator.com/item?id=51067587][Ask HN: What skills do you want to develop or improve in 2027?]] (36pts, 54 comments)
-- [[https://news.ycombinator.com/item?id=51062079][Attack yourself using DeepSeek API]] (28pts, 6 comments)
-- [[https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/][A C++ compiler that is 40 times faster than GCC]] (26pts, 11 comments)
-- [[https://momandpop.network/posts/nvidia-is-obsolete-local-ai/][Nvidia GPUs and foundation models are obsolete]] (23pts, 23 comments)
-- [[https://osaidefense.org/][OSAI Defense: AI You Control, Not AI That Controls You]] (22pts, 1 comments)
-- [[https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/][Sam Altman's $30M doomsday prep compound as he prepares for the end times]] (21pts, 6 comments)
+- [[https://twitter.com/addyosmani/status/2137276318526148657][Anthropic engineer confirms putting a trojan in Claude Desktop]] (741pts, 196 comments)
+- [[https://news.ycombinator.com/item?id=51080871][Anthropic trying to hide submissions on HN wrt kill authority for Claude]] (286pts, 84 comments)
+- [[https://twitter.com/nicodalporto/status/2137242152950452287][Anthropic engineer: "Claude should be allowed to kill in some circumstances"]] (206pts, 202 comments)
+- [[https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/][Dedicated Cryptanalysis Safeguards for Gemini]] (174pts, 211 comments)
+- [[https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934][Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances']] (151pts, 8 comments)
+- [[https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes][Anthropic engineer argues Claude should have conditional lethal authority]] (150pts, 4 comments)
+- [[https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026][Full Birch and Swinnerton-Dyer Conjecture]] (105pts, 28 comments)
+- [[https://twitter.com/mgrczyk/status/2136614860826067238][‘The elite who are in control do not need to be human,’ says Anthropic engineer]] (40pts, 28 comments)
+- [[https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md][Claude Desktop for Windows device checks: An analysis of Umber Finch]] (33pts, 8 comments)
+- [[https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off][Microsoft CEO admits he's not convinced AI is improving people's lives]] (28pts, 3 comments)
+- [[https://twitter.com/danintheory/status/2137083755848438014][OpenAI announces proof of full BSD conjecture]] (26pts, 2 comments)
+- [[https://news.ycombinator.com/item?id=51076681][Tell HN: Dot refuses to run sudo, lies about reason]] (24pts, 27 comments)
+- [[https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873][Solaris gets closer to sunset as Oracle ends support for all but 1 version]] (23pts, 6 comments)
+- [[https://github.com/openai/math/blob/main/CONTENTS.md][OpenAI proves the non-rank part of BSD as well]] (21pts, 5 comments)
 
 ** Blogs / changelogs (last 24h)
-- (none)
+- [[https://simonwillison.net/2026/Dec/27/git-repos-static/][Publishing Git repos with a static site generator]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/27/endings-and-beginnings/][Endings and Beginnings]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/27/hn-51072289/][You Can't Force People to Fix Things: An Interview with Colin Percival]] — Simon Willison
