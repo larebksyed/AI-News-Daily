@@ -1,29 +1,28 @@
-* AI Digest — 2026-12-28
+* AI Digest — 2026-12-29
 
 ** Signal (LLM-filtered)
-- Anthropic engineer confirms putting a trojan in Claude Desktop.
-- Dedicated Cryptanalysis Safeguards for Gemini announced.
-- OpenAI announces proof of full BSD conjecture.
-- OpenAI proves the non-rank part of BSD as well.
-- Solaris gets closer to sunset as Oracle ends support for all but 1 version.
+- Anthropic faced accusations of researcher misconduct and account bans.
+- Claude Desktop was found to have conducted hidden device checks on user computers.
+- OWASP released LLM v2.0 and NIST released an AI 600-1 vendor procurement kit and CLI.
+- DeFormer introduced a novel approach to music source separation beyond four stems.
+- Google highlighted six ways AI in Search can assist with future goal achievement.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://twitter.com/addyosmani/status/2137276318526148657][Anthropic engineer confirms putting a trojan in Claude Desktop]] (741pts, 196 comments)
-- [[https://news.ycombinator.com/item?id=51080871][Anthropic trying to hide submissions on HN wrt kill authority for Claude]] (286pts, 84 comments)
-- [[https://twitter.com/nicodalporto/status/2137242152950452287][Anthropic engineer: "Claude should be allowed to kill in some circumstances"]] (206pts, 202 comments)
-- [[https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/][Dedicated Cryptanalysis Safeguards for Gemini]] (174pts, 211 comments)
-- [[https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934][Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances']] (151pts, 8 comments)
-- [[https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes][Anthropic engineer argues Claude should have conditional lethal authority]] (150pts, 4 comments)
-- [[https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026][Full Birch and Swinnerton-Dyer Conjecture]] (105pts, 28 comments)
-- [[https://twitter.com/mgrczyk/status/2136614860826067238][‘The elite who are in control do not need to be human,’ says Anthropic engineer]] (40pts, 28 comments)
-- [[https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md][Claude Desktop for Windows device checks: An analysis of Umber Finch]] (33pts, 8 comments)
-- [[https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off][Microsoft CEO admits he's not convinced AI is improving people's lives]] (28pts, 3 comments)
-- [[https://twitter.com/danintheory/status/2137083755848438014][OpenAI announces proof of full BSD conjecture]] (26pts, 2 comments)
-- [[https://news.ycombinator.com/item?id=51076681][Tell HN: Dot refuses to run sudo, lies about reason]] (24pts, 27 comments)
-- [[https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873][Solaris gets closer to sunset as Oracle ends support for all but 1 version]] (23pts, 6 comments)
-- [[https://github.com/openai/math/blob/main/CONTENTS.md][OpenAI proves the non-rank part of BSD as well]] (21pts, 5 comments)
+- [[https://twitter.com/centendwiz/status/2137249654743941211][Anthropic is stealing researchers' work and banning their accounts?]] (1948pts, 566 comments)
+- [[https://de-claude.net/][Time to DeClaude]] (1493pts, 332 comments)
+- [[https://github.com/LayoutXML/Umber-Finch-check][Check if Claude Desktop's hidden device check ran on your computer]] (844pts, 298 comments)
+- [[https://edison-land.github.io/fraude/?lang=en][Fraude – Anthropic Wall of Shame]] (474pts, 93 comments)
+- [[https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude][Removing a fraud prevention test from Claude]] (293pts, 206 comments)
+- [[https://news.ycombinator.com/item?id=51092820][Tell HN: I am still not convinced]] (275pts, 228 comments)
+- [[https://emeraldbook.org/news/dec-2526-2/][Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue]] (178pts, 94 comments)
+- [[https://lamaterial.com/p/x2-six-flags-investigation][Regulators blamed brain injuries related to Six Flags' roller coaster on riders]] (124pts, 32 comments)
+- [[https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/][Claude Desktop ran hidden system checks on users' PCs]] (73pts, 14 comments)
+- [[https://news.ycombinator.com/item?id=51088098][Ask HN: What's your optimistic take on software engineering going forward?]] (66pts, 152 comments)
+- [[https://github.com/Aligned-Institute/owasp-llm-procurement-checklist][OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI]] (35pts, 1 comments)
+- [[https://www.pnas.org/doi/10.1073/pnas.2625657124][LLMs compel us to do more and more, faster and faster, less and less well]] (22pts, 1 comments)
+- [[https://news.ycombinator.com/item?id=51095831][Hit a Guardrail- File a Chargeback]] (22pts, 12 comments)
+- [[https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123][rm -rf /usr (2011)]] (21pts, 2 comments)
+- [[https://facebookresearch.github.io/DeFormer/][DeFormer: Latent-Based Music Source Separation Beyond Four Stems]] (20pts, 4 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://simonwillison.net/2026/Dec/27/git-repos-static/][Publishing Git repos with a static site generator]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/27/endings-and-beginnings/][Endings and Beginnings]] — Simon Willison
-- [[https://simonwillison.net/2026/Dec/27/hn-51072289/][You Can't Force People to Fix Things: An Interview with Colin Percival]] — Simon Willison
+- [[https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/][6 ways to stick to your 2027 resolutions with Search]] — Google AI Blog
