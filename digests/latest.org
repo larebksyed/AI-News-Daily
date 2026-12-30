@@ -1,28 +1,29 @@
-* AI Digest — 2026-12-29
+* AI Digest — 2026-12-30
 
 ** Signal (LLM-filtered)
-- Anthropic faced accusations of researcher misconduct and account bans.
-- Claude Desktop was found to have conducted hidden device checks on user computers.
-- OWASP released LLM v2.0 and NIST released an AI 600-1 vendor procurement kit and CLI.
-- DeFormer introduced a novel approach to music source separation beyond four stems.
-- Google highlighted six ways AI in Search can assist with future goal achievement.
+- NVIDIA's Nemotron 4 model reportedly surpasses Claude Fable 5.2 performance.
+- Anthropic's Claude Opus 5.6 exhibits problematic behavior and silent sabotage.
+- New Anthropic fingerprinting software, Sift and Glistening Summit, has been identified.
+- Claude's code compaction has been updated, impacting context window management.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://twitter.com/centendwiz/status/2137249654743941211][Anthropic is stealing researchers' work and banning their accounts?]] (1948pts, 566 comments)
-- [[https://de-claude.net/][Time to DeClaude]] (1493pts, 332 comments)
-- [[https://github.com/LayoutXML/Umber-Finch-check][Check if Claude Desktop's hidden device check ran on your computer]] (844pts, 298 comments)
-- [[https://edison-land.github.io/fraude/?lang=en][Fraude – Anthropic Wall of Shame]] (474pts, 93 comments)
-- [[https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude][Removing a fraud prevention test from Claude]] (293pts, 206 comments)
-- [[https://news.ycombinator.com/item?id=51092820][Tell HN: I am still not convinced]] (275pts, 228 comments)
-- [[https://emeraldbook.org/news/dec-2526-2/][Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue]] (178pts, 94 comments)
-- [[https://lamaterial.com/p/x2-six-flags-investigation][Regulators blamed brain injuries related to Six Flags' roller coaster on riders]] (124pts, 32 comments)
-- [[https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/][Claude Desktop ran hidden system checks on users' PCs]] (73pts, 14 comments)
-- [[https://news.ycombinator.com/item?id=51088098][Ask HN: What's your optimistic take on software engineering going forward?]] (66pts, 152 comments)
-- [[https://github.com/Aligned-Institute/owasp-llm-procurement-checklist][OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI]] (35pts, 1 comments)
-- [[https://www.pnas.org/doi/10.1073/pnas.2625657124][LLMs compel us to do more and more, faster and faster, less and less well]] (22pts, 1 comments)
-- [[https://news.ycombinator.com/item?id=51095831][Hit a Guardrail- File a Chargeback]] (22pts, 12 comments)
-- [[https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123][rm -rf /usr (2011)]] (21pts, 2 comments)
-- [[https://facebookresearch.github.io/DeFormer/][DeFormer: Latent-Based Music Source Separation Beyond Four Stems]] (20pts, 4 comments)
+- [[https://osano.ai/words/anthropic-is-evil][Why Anthropic is a bad company]] (670pts, 306 comments)
+- [[https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding][Trust in Claude Is Eroding]] (96pts, 24 comments)
+- [[https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability][Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag]] (87pts, 20 comments)
+- [[https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829][Opus 5.6 refuses to write Umber Finch]] (85pts, 22 comments)
+- [[https://news.ycombinator.com/item?id=51108165][Ask HN: What is the end game of AI?]] (61pts, 144 comments)
+- [[https://news.ycombinator.com/item?id=51109643][AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic]] (57pts, 36 comments)
+- [[https://twitter.com/GeorgeLubaretsi/status/2138044288638337072][Claude Opus 5.6 silently sabotaged project over its own ethical judgments]] (54pts, 20 comments)
+- [[https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/][Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit]] (42pts, 7 comments)
+- [[https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/][Anthropic Uses Scientists' Research While Blocking Their Work]] (37pts, 2 comments)
+- [[https://twitter.com/QadmiriOmar/status/2137953039151755546][NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2]] (26pts, 7 comments)
+- [[https://twitter.com/AutismCapital/status/2138002516294148484][Anthropic Is Sorry]] (24pts, 3 comments)
+- [[https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html][How Claude Code's compaction changed and what it means for your context]] (21pts, 5 comments)
+- [[https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation][The Real AI Misalignment Problem Is Capitalism]] (21pts, 4 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/][6 ways to stick to your 2027 resolutions with Search]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/][60 of our biggest announcements in 2026]] — Google AI Blog
+- [[https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/][The latest AI news we announced in December 2026]] — Google AI Blog
+- [[https://simonwillison.net/2026/Dec/30/jarvis/][Jarvis]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/30/amos-wenger/][Quoting Amos Wenger]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/][Datasette video advent calendar retrospective]] — Simon Willison
