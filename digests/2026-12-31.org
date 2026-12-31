@@ -1,0 +1,19 @@
+* AI Digest — 2026-12-31
+
+** Signal (LLM-filtered)
+- SpaceX utilized Anthropic AI for Grok training.
+- Anthropic replaced Umber Finch spyware with Glistening Summit.
+- Developers are reportedly departing the Anthropic ecosystem.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html][SpaceX used Anthropic AI to train Grok]] (498pts, 408 comments)
+- [[https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/][Anthropic replaced the spyware Umber Finch with another: Glistening Summit]] (347pts, 87 comments)
+- [[https://declauding.org/][Request Your Claude Data]] (137pts, 10 comments)
+- [[https://imgur.com/a/3YQon9a][Claude 5.6 now bans genealogical research?]] (117pts, 88 comments)
+- [[https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html][Elon Musk Copied Anthropic's A.I. and Got Caught]] (32pts, 4 comments)
+- [[https://www.reddit.com/r/codex/comments/1yx4p9j/got_banned_for_csam_studying_as_a_med_student/][OpenAI User got banned for "CSAM" material from Medical Flashcards]] (23pts, 3 comments)
+- [[https://news.ycombinator.com/item?id=51123267][AI is going to kill us all]] (20pts, 50 comments)
+- [[https://coryalthoff.com/essays/developers-are-leaving-the-anthropic-ecosystem-in-droves][Developers are leaving the Anthropic ecosystem in droves]] (20pts, 2 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://simonwillison.net/2026/Dec/30/helen-toner/][Quoting Helen Toner]] — Simon Willison
