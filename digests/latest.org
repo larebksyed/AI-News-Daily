@@ -1,19 +1,29 @@
-* AI Digest — 2026-12-31
+* AI Digest — 2027-01-01
 
 ** Signal (LLM-filtered)
-- SpaceX utilized Anthropic AI for Grok training.
-- Anthropic replaced Umber Finch spyware with Glistening Summit.
-- Developers are reportedly departing the Anthropic ecosystem.
+- ChatGPT Desktop uploads local code for training and analytics, but users can opt out.
+- Opus 5.5 is actively checking licenses, indicating a focus on licensing compliance.
+- Gemini Flash API prices have doubled, suggesting a significant shift in market pricing for AI services.
+- Three low-cost models outperformed Claude Opus 5.5 on a coding benchmark.
+- Grok 5 and River-1-Base have been released, indicating model advancements.
 
 ** Hacker News (last 24h, sorted by points)
-- [[https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html][SpaceX used Anthropic AI to train Grok]] (498pts, 408 comments)
-- [[https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/][Anthropic replaced the spyware Umber Finch with another: Glistening Summit]] (347pts, 87 comments)
-- [[https://declauding.org/][Request Your Claude Data]] (137pts, 10 comments)
-- [[https://imgur.com/a/3YQon9a][Claude 5.6 now bans genealogical research?]] (117pts, 88 comments)
-- [[https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html][Elon Musk Copied Anthropic's A.I. and Got Caught]] (32pts, 4 comments)
-- [[https://www.reddit.com/r/codex/comments/1yx4p9j/got_banned_for_csam_studying_as_a_med_student/][OpenAI User got banned for "CSAM" material from Medical Flashcards]] (23pts, 3 comments)
-- [[https://news.ycombinator.com/item?id=51123267][AI is going to kill us all]] (20pts, 50 comments)
-- [[https://coryalthoff.com/essays/developers-are-leaving-the-anthropic-ecosystem-in-droves][Developers are leaving the Anthropic ecosystem in droves]] (20pts, 2 comments)
+- [[https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass][ChatGPT Desktop uploads local code with training and analytics off]] (1368pts, 479 comments)
+- [[https://news.ycombinator.com/item?id=51139671][Tell HN: Opus 5.5 is aggressively checking licenses]] (437pts, 328 comments)
+- [[https://twitter.com/thdxr/status/2138493207973376212][Opus 5.6 refuses to engage in jokes about Anthropic or Dario]] (381pts, 150 comments)
+- [[https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic][Every new Democrat in the House has campaign money from people at Anthropic]] (314pts, 176 comments)
+- [[https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/][OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History]] (257pts, 264 comments)
+- [[https://news.ycombinator.com/item?id=51139409][Ask HN: Good alternatives to Claude?]] (250pts, 159 comments)
+- [[https://news.ycombinator.com/item?id=51140488][Ask HN: What explains Anthropic's recent string of unpopular decisions?]] (113pts, 124 comments)
+- [[https://news.ycombinator.com/item?id=51142125][Tell HN: Today I have some hope about programming]] (100pts, 45 comments)
+- [[https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider][Chat titles and location data erroneously shared with fraud prevention provider]] (94pts, 5 comments)
+- [[https://www.hallattorneys.com/anthropic][Anthropic Claude Desktop Privacy Class Action]] (80pts, 6 comments)
+- [[https://news.ycombinator.com/item?id=51130664][2027 inflation comes early: Gemini Flash API prices double Jan 1]] (70pts, 26 comments)
+- [[https://pathguided.com/reports/workhorses][Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks]] (60pts, 5 comments)
+- [[https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf][Claude Shannon: Scientific Aspects of Juggling (1993) (pdf)]] (41pts, 10 comments)
+- [[https://www.reddit.com/r/ClaudeAI/comments/1yyc8s6/opus_refusing_to_store_any_jokes_about_dario_or/][Opus refusing to store any jokes about Dario or Anthropic]] (27pts, 3 comments)
 
 ** Blogs / changelogs (last 24h)
-- [[https://simonwillison.net/2026/Dec/30/helen-toner/][Quoting Helen Toner]] — Simon Willison
+- [[https://simonwillison.net/2027/Jan/1/ben-collins/][Quoting Ben Collins]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/31/unkernel/][unkernel]] — Simon Willison
+- [[https://simonwillison.net/2026/Dec/31/grok-5-river-1/][Grok 5 and River-1-Base]] — Simon Willison
