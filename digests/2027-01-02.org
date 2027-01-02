@@ -1,0 +1,27 @@
+* AI Digest — 2027-01-02
+
+** Signal (LLM-filtered)
+- Codex Desktop sends raw Git diffs to analytics with analytics disabled.
+- Ask HN: What tools are you using to avoid AI lock in?
+- Tell HN: You can't ever change your Anthropic email.
+- Anthropic says it 'unintentionally' sent chat and location data to a third party.
+- Gemini 4 Neon is in a sustained nerf.
+- Claude fraud modules use prompt injection to deter agents from doing writeups.
+
+** Hacker News (last 24h, sorted by points)
+- [[https://github.com/openai/codex/issues/71902][Codex Desktop sends raw Git diffs to analytics with analytics disabled]] (972pts, 2 comments)
+- [[https://news.ycombinator.com/item?id=51147014][Ask HN: What tools are you using to avoid AI lock in?]] (435pts, 402 comments)
+- [[https://news.ycombinator.com/item?id=51145835][Tell HN: You can't ever change your Anthropic email]] (423pts, 284 comments)
+- [[https://simonwillison.net/2027/Jan/1/2026-in-llms/][2026 in LLMs: The year of tools in a loop]] (146pts, 70 comments)
+- [[https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift][Anthropic says it 'unintentionally' sent chat and location data to a third party]] (66pts, 13 comments)
+- [[https://openaudible.org/][OpenAudible has been discontinued]] (62pts, 31 comments)
+- [[https://henrygetz.github.io/PhotoBomb3D/][Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube]] (54pts, 5 comments)
+- [[https://news.ycombinator.com/item?id=51153304][Claude fraud modules use prompt injection to deter agents from doing writeups]] (35pts, 5 comments)
+- [[https://www.nerfcheck.com][Gemini 4 Neon is in a sustained nerf]] (34pts, 16 comments)
+- [[https://news.ycombinator.com/item?id=51154938][AI Has Dehumanized Me]] (33pts, 40 comments)
+- [[https://github.com/iamjackg/mi1gba][Show HN: mi1gba – Run Monkey Island 1 on a GBA]] (24pts, 2 comments)
+- [[https://twitter.com/digitalnoah/status/2139037363905220667][Grok 5 has more horrendous terms than Anthropic]] (24pts, 2 comments)
+- [[https://news.ycombinator.com/item?id=51148198][Ask HN: Would you buy your own slop?]] (24pts, 15 comments)
+
+** Blogs / changelogs (last 24h)
+- [[https://simonwillison.net/2027/Jan/1/2026-in-llms/][2026 in LLMs: The year of tools in a loop]] — Simon Willison
